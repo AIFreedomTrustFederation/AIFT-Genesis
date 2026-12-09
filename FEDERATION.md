@@ -77,7 +77,7 @@ Before implementation, inspect existing contracts and reuse their owners; distin
 
 ## V43 human-approval reconciliation (documentation only)
 
-Status: 2026-12-08 reconciliation against ledger #82 and live PR head 9fbf6c944af3fc5079f0b1293cc728b375a5147a. Documentation only: this adds the classification below and changes no code, behavior, permissions, rulesets, required checks, release hold, consent, privacy, attribution, licensing or opt-out. The PR stays a draft and is not merged. No production activation or independent acceptance is claimed.
+Status: historical reconciliation recorded 2026-12-08 against ledger #82 and the preceding V40 candidate `9fbf6c944af3fc5079f0b1293cc728b375a5147a` (not the current PR head). This classification is documentation only and does not change code, behavior, permissions, rulesets, required checks, release holds, consent, privacy, attribution, licensing or opt-out. PR state, exact-head checks, integration and independent acceptance must be established from current GitHub evidence.
 
 ### Findings (policy instances)
 
@@ -95,7 +95,7 @@ Class key: A0 routine engineering, automated verification sufficient; A1 routine
 
 ### Scope
 
-18 files with approval-language hits; 8 policy instances classified. Human-approval mentions outside the policy files are prose, creative, UI or data-schema notes, not approval gates. The full machine-readable inventory (506 lines / 306 files) is in the V43 scratch ledger; this section records the policy instances that govern the repository.
+18 files with approval-language hits; 8 policy instances classified. Human-approval mentions outside the policy files are prose, creative, UI or data-schema notes, not approval gates. The coordinator reported a machine-readable inventory (506 lines / 306 files) in the V43 scratch ledger; a durable, sanitized GitHub artifact has not been independently verified here; this section records the policy instances that govern the repository.
 
 ### Preserved
 
