@@ -1,0 +1,234 @@
+{
+  "schema": "aift.fuip.authorization.v1",
+  "version": 1,
+  "status": "proposed-disabled",
+  "issuer": "https://identity.aifreedomtrust.com",
+  "issuer_commissioned": false,
+  "identity_layers": [
+    "local",
+    "sovereign",
+    "trust",
+    "application",
+    "agent",
+    "service"
+  ],
+  "subject": "immutable opaque subject from existing Federation account authority; not email, username or device",
+  "credential": {
+    "access_ttl_seconds": 300,
+    "authorization_code_ttl_seconds": 60,
+    "refresh_rotation_required": true,
+    "exact_audience": true,
+    "pkce": "S256",
+    "authorization_code_single_use": true,
+    "refresh_reuse_revokes_family": true,
+    "introspection": "authenticated resource server, no caller-supplied claims",
+    "default_deny": true
+  },
+  "legacy": {
+    "audience": "aift-mcp",
+    "scopes": [
+      "booksmith:read",
+      "booksmith:write",
+      "booksmith:export"
+    ],
+    "migration": "retain existing provider validation; never accept as a FUIP audience or cloud grant"
+  },
+  "applications": [
+    {
+      "id": "booksmith",
+      "audience": "aift-booksmith",
+      "enabled": false,
+      "roles": {
+        "member": [
+          "booksmith:read",
+          "booksmith:write",
+          "booksmith:export"
+        ],
+        "operator": [
+          "booksmith:read",
+          "booksmith:publish:review"
+        ],
+        "administrator": [
+          "booksmith:members:manage",
+          "booksmith:policy:manage"
+        ]
+      }
+    },
+    {
+      "id": "cloud",
+      "audience": "aift-cloud",
+      "enabled": false,
+      "roles": {
+        "member": [
+          "cloud:workspace:read",
+          "cloud:workspace:create",
+          "cloud:storage:read",
+          "cloud:storage:write"
+        ],
+        "operator": [
+          "cloud:workspace:read",
+          "cloud:compute:inspect",
+          "cloud:deployments:inspect",
+          "cloud:logs:read"
+        ],
+        "administrator": [
+          "cloud:members:manage",
+          "cloud:policy:manage",
+          "cloud:sessions:revoke"
+        ]
+      }
+    },
+    {
+      "id": "aetherion",
+      "audience": "aift-aetherion",
+      "enabled": false,
+      "roles": {
+        "member": [
+          "aetherion:chat:read",
+          "aetherion:chat:write",
+          "aetherion:memory:read",
+          "aetherion:memory:write"
+        ],
+        "operator": [
+          "aetherion:models:inspect"
+        ],
+        "administrator": [
+          "aetherion:policy:manage"
+        ]
+      }
+    },
+    {
+      "id": "mysterion",
+      "audience": "aift-mysterion",
+      "enabled": false,
+      "roles": {
+        "member": [
+          "mysterion:workspace:read",
+          "mysterion:workspace:write"
+        ],
+        "operator": [
+          "mysterion:coordination:inspect"
+        ],
+        "administrator": [
+          "mysterion:policy:manage"
+        ]
+      }
+    },
+    {
+      "id": "biozoe",
+      "audience": "aift-biozoe",
+      "enabled": false,
+      "roles": {
+        "member": [
+          "biozoe:records:read",
+          "biozoe:contributions:submit"
+        ],
+        "operator": [
+          "biozoe:records:review"
+        ],
+        "administrator": [
+          "biozoe:policy:manage"
+        ]
+      }
+    },
+    {
+      "id": "mobox",
+      "audience": "aift-mobox",
+      "enabled": false,
+      "roles": {
+        "member": [
+          "mobox:workspace:read",
+          "mobox:workspace:write"
+        ],
+        "operator": [
+          "mobox:jobs:inspect"
+        ],
+        "administrator": [
+          "mobox:policy:manage"
+        ]
+      }
+    },
+    {
+      "id": "os",
+      "audience": "aift-os",
+      "enabled": false,
+      "roles": {
+        "member": [
+          "os:workspace:read"
+        ],
+        "operator": [
+          "os:jobs:inspect",
+          "os:evidence:inspect"
+        ],
+        "administrator": [
+          "os:policy:manage"
+        ]
+      }
+    },
+    {
+      "id": "forge",
+      "audience": "aift-forge",
+      "enabled": false,
+      "roles": {
+        "member": [
+          "forge:repository:read"
+        ],
+        "operator": [
+          "forge:builds:inspect"
+        ],
+        "administrator": [
+          "forge:policy:manage"
+        ]
+      }
+    },
+    {
+      "id": "identity",
+      "audience": "aift-identity",
+      "enabled": false,
+      "roles": {
+        "member": [
+          "identity:profile:read",
+          "identity:profile:write",
+          "identity:sessions:read",
+          "identity:sessions:revoke-self"
+        ],
+        "operator": [
+          "identity:security:inspect"
+        ],
+        "administrator": [
+          "identity:policy:manage"
+        ]
+      }
+    },
+    {
+      "id": "communications",
+      "audience": "aift-communications",
+      "enabled": false,
+      "roles": {
+        "member": [
+          "communications:inbox:read",
+          "communications:preferences:write"
+        ],
+        "operator": [
+          "communications:delivery:inspect"
+        ],
+        "administrator": [
+          "communications:policy:manage"
+        ]
+      }
+    }
+  ],
+  "constraints": {
+    "explicit_membership": true,
+    "consent": true,
+    "tenant_binding": true,
+    "resource_binding": true,
+    "application_revocation": true,
+    "account_revocation": true,
+    "workload_execution": false,
+    "production_changes": false,
+    "monetary_execution": false,
+    "agent_delegation_requires_separate_contract": true,
+    "service_identity_requires_separate_contract": true
+  }
+}
