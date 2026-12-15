@@ -38,6 +38,10 @@
           }
         },
         {
+          "name": "Install test dependencies",
+          "run": "python3 -m pip install -r requirements-dev.txt"
+        },
+        {
           "name": "Run manifest tests",
           "run": "python -m unittest discover -s tests -v"
         },

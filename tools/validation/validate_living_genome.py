@@ -6,6 +6,8 @@ import argparse
 import hashlib
 import json
 import sys
+
+import jsonschema
 from pathlib import Path
 from typing import Any
 
@@ -14,6 +16,7 @@ DEFAULT_MANIFEST = REPO_ROOT / "manifests" / "living-genome.manifest.json"
 PROJECTION_PATH = REPO_ROOT / "manifests" / "aetherion.flight-paper.projection.json"
 TREE_PATH = REPO_ROOT / "manifests" / "tree.manifest.json"
 ATLAS_PATH = REPO_ROOT / "manifests" / "living-atlas.manifest.json"
+DEFAULT_SCHEMA_PATH = REPO_ROOT / "schemas" / "LivingGenome.schema.json"
 FORBIDDEN_KEYS = {
     "privateRecord",
     "privateRecords",
@@ -83,8 +86,14 @@ def validate_living_genome(
     projection_path: Path = PROJECTION_PATH,
     tree_path: Path = TREE_PATH,
     atlas_path: Path = ATLAS_PATH,
+    schema_path: Path = DEFAULT_SCHEMA_PATH,
 ) -> dict[str, int]:
     manifest = load_json(manifest_path)
+    schema = load_json(schema_path)
+    try:
+        jsonschema.validate(manifest, schema)
+    except jsonschema.ValidationError as exc:
+        fail(f"Living Genome manifest/schema validation failed: {exc.message}")
     projection = load_json(projection_path)
     tree = load_json(tree_path)
     atlas = load_json(atlas_path)

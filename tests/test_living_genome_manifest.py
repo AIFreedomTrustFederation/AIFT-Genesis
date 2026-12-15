@@ -91,6 +91,24 @@ class LivingGenomeManifestTests(unittest.TestCase):
             with self.assertRaises(Exception):
                 validate_living_genome(path)
 
+    def test_manifest_against_json_schema(self) -> None:
+        import json
+
+        manifest = json.loads(MANIFEST_PATH.read_text(encoding="utf-8"))
+        schema = json.loads((ROOT / "schemas" / "LivingGenome.schema.json").read_text(encoding="utf-8"))
+        import jsonschema
+
+        jsonschema.validate(manifest, schema)
+
+    def test_schema_violation_is_rejected(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "living-genome.manifest.json"
+            manifest = json.loads(MANIFEST_PATH.read_text(encoding="utf-8"))
+            manifest["unexpectedField"] = True
+            path.write_text(json.dumps(manifest), encoding="utf-8")
+            with self.assertRaises(Exception):
+                validate_living_genome(path)
+
 
 if __name__ == "__main__":
     unittest.main()
