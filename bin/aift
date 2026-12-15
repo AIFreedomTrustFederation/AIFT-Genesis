@@ -328,6 +328,13 @@ cmd_trust_init() {
   validate_no_unreplaced_tokens "$target"
   validate_no_placeholder_language "$target"
   validate_json "$target"
+  if [ -f "$AIFT_HOME/tools/trust-seed/living_genome.py" ]; then
+    python3 "$AIFT_HOME/tools/trust-seed/living_genome.py" init \
+      --trust "$target" \
+      --manifest "$AIFT_HOME/manifests/living-genome.manifest.json" \
+      --schema "$AIFT_HOME/schemas/LivingGenome.schema.json" || fail "Living Genome binding failed for $target"
+    validate_json "$target"
+  fi
 
   (
     cd "$target"
@@ -378,6 +385,13 @@ cmd_trust_validate() {
 
   validate_json "$target"
   echo "JSON: OK"
+
+  if [ -f "$target/LIVING_GENOME.json" ]; then
+    python3 "$AIFT_HOME/tools/trust-seed/living_genome.py" verify --trust "$target" || fail "Living Genome binding validation failed"
+    echo "Living Genome binding: OK"
+  else
+    echo "Warning: no LIVING_GENOME.json; aift trust init binds one"
+  fi
 
   if [ -d "$target/.git" ]; then
     (
