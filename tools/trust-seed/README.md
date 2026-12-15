@@ -16,6 +16,8 @@ python3 tools/trust-seed/living_genome.py update \
   --trust /path/to/trust --manifest /path/to/new-manifest.json
 python3 tools/trust-seed/living_genome.py rollback \
   --trust /path/to/trust --update-id <sha-prefix>
+python3 tools/trust-seed/living_genome.py revoke \
+  --trust /path/to/trust --reason "<reason>"
 python3 tools/trust-seed/living_genome.py history --trust /path/to/trust
 ```
 

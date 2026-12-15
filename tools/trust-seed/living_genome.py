@@ -147,6 +147,9 @@ def copy_bindings(trust: Path, manifest: Path, schema: Path) -> tuple[str, str]:
 
 
 def verify_trust(trust: Path) -> dict[str, Any]:
+    revocation_path = trust / "REVOKED.json"
+    if revocation_path.is_file():
+        fail("trust binding is revoked")
     binding_path = trust / BINDING_NAME
     manifest_path = trust / MANIFEST_NAME
     schema_path = trust / SCHEMA_NAME
@@ -240,16 +243,33 @@ def cmd_rollback(args: argparse.Namespace) -> int:
     history = args.trust / HISTORY_DIR / args.update_id
     if not history.is_dir():
         fail(f"unknown update id: {args.update_id}")
-    verify_trust(args.trust)
     previous_binding = load_json(history / BINDING_NAME)
     previous_sha = previous_binding["source"]["manifestSha256"]
     shutil.copy2(history / MANIFEST_NAME, args.trust / MANIFEST_NAME)
     shutil.copy2(history / SCHEMA_NAME, args.trust / SCHEMA_NAME)
     shutil.copy2(history / BINDING_NAME, args.trust / BINDING_NAME)
+    revocation_path = args.trust / "REVOKED.json"
+    if revocation_path.exists():
+        revocation_path.unlink()
     result = verify_trust(args.trust)
     if result["manifestSha256"] != previous_sha:
         fail("rollback manifest digest mismatch")
     print(f"Living Genome rolled back to {previous_sha}")
+    return 0
+
+
+def cmd_revoke(args: argparse.Namespace) -> int:
+    ensure_trust(args.trust)
+    verify_trust(args.trust)
+    binding = load_json(args.trust / BINDING_NAME)
+    revocation = {
+        "schema": "aift.living-genome.trust-revocation.v1",
+        "revoked": True,
+        "reason": args.reason,
+        "previousManifestSha256": binding["source"]["manifestSha256"],
+    }
+    write_json(args.trust / "REVOKED.json", revocation)
+    print(f"Living Genome binding revoked: {args.reason}")
     return 0
 
 
@@ -292,6 +312,11 @@ def build_parser() -> argparse.ArgumentParser:
     rollback.add_argument("--trust", type=Path, required=True)
     rollback.add_argument("--update-id", required=True)
     rollback.set_defaults(func=cmd_rollback)
+
+    revoke = subparsers.add_parser("revoke", help="revoke a trust binding without deleting retained history")
+    revoke.add_argument("--trust", type=Path, required=True)
+    revoke.add_argument("--reason", required=True)
+    revoke.set_defaults(func=cmd_revoke)
 
     history = subparsers.add_parser("history", help="list retained Living Genome updates")
     history.add_argument("--trust", type=Path, required=True)
