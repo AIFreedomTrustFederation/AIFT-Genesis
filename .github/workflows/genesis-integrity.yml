@@ -46,6 +46,10 @@
           "run": "python tools/validation/validate_tree.py\npython tools/validation/validate_atlas.py"
         },
         {
+          "name": "Validate Living Genome",
+          "run": "python tools/validation/validate_living_genome.py\npython tools/generate_living_genome.py --check"
+        },
+        {
           "name": "Check deterministic Tree artifacts",
           "run": "python tools/tree/render_tree.py --check"
         },

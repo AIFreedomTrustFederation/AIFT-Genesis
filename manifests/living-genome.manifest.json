@@ -1,0 +1,528 @@
+{
+  "atlas": {
+    "entityId": "publication-living-genome",
+    "manifest": "manifests/living-atlas.manifest.json"
+  },
+  "authority": {
+    "executionAuthorized": false,
+    "monetaryActivation": false,
+    "productionCertified": false,
+    "ratifiedAmendment": false
+  },
+  "chapters": [
+    {
+      "id": "aift.flight.constitutional-roots",
+      "markdownSha256": "d3dc72308909b782cc4ee0bf6d329f9ea43b00e8b20bbf8fa8424132a8afa914",
+      "number": 1,
+      "sourceChapterId": "aift.flight.constitutional-roots",
+      "title": "Constitutional roots and the living architecture"
+    },
+    {
+      "id": "aift.flight.twelve-natives",
+      "markdownSha256": "e5433f75c63604c2647252d4f14e1fd5d71e7fe4991bc8a1bff8c13621bec9f8",
+      "number": 2,
+      "sourceChapterId": "aift.flight.twelve-natives",
+      "title": "Twelve living operations"
+    },
+    {
+      "id": "aift.flight.living-spectrum",
+      "markdownSha256": "88977658a70de7c21427f90811b33a33e816ede7dc1fb402e1beb1c1968cd3a6",
+      "number": 3,
+      "sourceChapterId": "aift.flight.living-spectrum",
+      "title": "The Living Spectrum and the restorative economy"
+    },
+    {
+      "id": "aift.flight.federation-organs",
+      "markdownSha256": "5653b15dcc9abef6772c329f196c58cb3f650f2a67d47822ce1460916fda04b2",
+      "number": 4,
+      "sourceChapterId": "aift.flight.federation-organs",
+      "title": "A Federation of living organs"
+    },
+    {
+      "id": "aift.flight.sovereign-security",
+      "markdownSha256": "4715736814d0ebe03dc91abe3b1036e14819b676c0cfb4320806261d1d041342",
+      "number": 5,
+      "sourceChapterId": "aift.flight.sovereign-security",
+      "title": "Sovereign security and release discipline"
+    },
+    {
+      "id": "aift.flight.implementation-generations",
+      "markdownSha256": "3c7490cccd11d6cfde377d306a33c68ac06a807826705ceb7dce8b3559942751",
+      "number": 6,
+      "sourceChapterId": "aift.flight.implementation-generations",
+      "title": "Implementation generations"
+    },
+    {
+      "id": "aift.flight.executable-architecture",
+      "markdownSha256": "8babac5c0fd5c16c934aa3e50e188138c528c68bc6c96bcfdbcc66d10a392843",
+      "number": 7,
+      "sourceChapterId": "aift.flight.executable-architecture",
+      "title": "Sovereignty as an executable architecture"
+    },
+    {
+      "id": "aift.flight.native-intelligence",
+      "markdownSha256": "03d3f1ac5d3b7534456617d614e4af6276cc5430d9f391da37435b142ed39989",
+      "number": 8,
+      "sourceChapterId": "aift.flight.native-intelligence",
+      "title": "Native intelligence and Monolithic0de"
+    },
+    {
+      "id": "aift.flight.artifact-gateway",
+      "markdownSha256": "0a5f9a3d2649fbf75f2fc08b31eb1e378daeff9c3f22ba594369e60d73889679",
+      "number": 9,
+      "sourceChapterId": "aift.flight.artifact-gateway",
+      "title": "Authority, the Universal Federation Artifact Gateway and living execution"
+    },
+    {
+      "id": "aift.flight.nervous-system",
+      "markdownSha256": "fcdf4ebce7b01872e3678195dd27e429ec641c763a35c0b9a31142f5742c7e04",
+      "number": 10,
+      "sourceChapterId": "aift.flight.nervous-system",
+      "title": "The Federation Nervous System, Living Memory and Observatory"
+    },
+    {
+      "id": "aift.flight.identity-communications",
+      "markdownSha256": "9cc619a0aefbad9fd161e8e1e6c6175b7e77ef74056c77e276c24bc37e5eb027",
+      "number": 11,
+      "sourceChapterId": "aift.flight.identity-communications",
+      "title": "Identity, communications and provider independence"
+    },
+    {
+      "id": "aift.flight.constitutional-philosophy",
+      "markdownSha256": "5b57f2ca335a09f4100e2dec3d28ff7bbc7f3db24bbdfd80f8d2046b96d2d902",
+      "number": 12,
+      "sourceChapterId": "aift.flight.constitutional-philosophy",
+      "title": "Constitutional philosophy: relationship without domination"
+    },
+    {
+      "id": "aift.flight.circleunchain-protocol",
+      "markdownSha256": "02a4702b4cf60508e23386ef92cfba31a5fcdbe6052b499574eb48989db1ac38",
+      "number": 13,
+      "sourceChapterId": "aift.flight.circleunchain-protocol",
+      "title": "CircleUnchain: reference protocol and state model"
+    },
+    {
+      "id": "aift.flight.harmony-finality",
+      "markdownSha256": "8453344da509ef9c78fb14ad27f7ceb567e28d1b7c03a5ca72c01e083988e686",
+      "number": 14,
+      "sourceChapterId": "aift.flight.harmony-finality",
+      "title": "Harmony, finality and distributed stewardship"
+    },
+    {
+      "id": "aift.flight.monetary-specification",
+      "markdownSha256": "0902dd035eeb100072d92ba21328011ddb41c6bcd2663644eb98564e7d306576",
+      "number": 15,
+      "sourceChapterId": "aift.flight.monetary-specification",
+      "title": "Monetary specification: abundance under constitutional discipline"
+    },
+    {
+      "id": "aift.flight.holographic-inheritance",
+      "markdownSha256": "0cbf3969a86fff540b001516f7e5abbea5cf01cf22da7695a1e41ecd1c710042",
+      "number": 16,
+      "sourceChapterId": "aift.flight.holographic-inheritance",
+      "title": "Holographic Sovereign Inheritance: Worlds Within Worlds"
+    },
+    {
+      "id": "aift.flight.reverse-pyramid",
+      "markdownSha256": "6233cf3f9e2382ed18a002161438cdb36fe87a5e030d6808221e5b05be4d1731",
+      "number": 17,
+      "sourceChapterId": "aift.flight.reverse-pyramid",
+      "title": "The Reverse Pyramid Economy and recursive Living Treasury"
+    },
+    {
+      "id": "aift.flight.monetary-value-exchange",
+      "markdownSha256": "9f72846d658aef17a5572d214c23f00fd2440699019fbc98e8cc1df70c43e48d",
+      "number": 18,
+      "sourceChapterId": "aift.flight.monetary-value-exchange",
+      "title": "Aetherion Monetary Value Exchange and Universal Sovereign Generation"
+    },
+    {
+      "id": "aift.flight.post-quantum-security",
+      "markdownSha256": "dff628190c8a51e131c2a4f4036a2686d71cc16e495a8bfb58cce6a3d704eca1",
+      "number": 19,
+      "sourceChapterId": "aift.flight.post-quantum-security",
+      "title": "Post-quantum security and threat model"
+    },
+    {
+      "id": "aift.flight.privacy-portability",
+      "markdownSha256": "68a9d697e858f1f10bd20e5e1d0607eae8ec3c5d38f384535ac921ab1af537c8",
+      "number": 20,
+      "sourceChapterId": "aift.flight.privacy-portability",
+      "title": "Human identity, privacy, memory and portable infrastructure"
+    },
+    {
+      "id": "aift.flight.governance-accountability",
+      "markdownSha256": "0c8c69846f61354327a972bd685b95e0e07b4c2f344b806a0566457215265baa",
+      "number": 21,
+      "sourceChapterId": "aift.flight.governance-accountability",
+      "title": "Governance, law and social accountability"
+    },
+    {
+      "id": "aift.flight.research-commissioning",
+      "markdownSha256": "9099629c06cfba22293ba215dbbb9d8885d9c7db4092c4543ef079253adeb8e0",
+      "number": 22,
+      "sourceChapterId": "aift.flight.research-commissioning",
+      "title": "Research, commissioning and measurable success"
+    },
+    {
+      "id": "aift.flight.glossary",
+      "markdownSha256": "a4586de1789158e679d6b5251211e65f66aae048999ce7a3fcc15769f273f973",
+      "number": 23,
+      "sourceChapterId": "aift.flight.glossary",
+      "title": "Glossary and boundaries"
+    },
+    {
+      "id": "aift.flight.continuing-covenant",
+      "markdownSha256": "c8e0ecb1307f00e0cea642a4f206047b4eb550e123084b63334b56183c50077f",
+      "number": 24,
+      "sourceChapterId": "aift.flight.continuing-covenant",
+      "title": "The continuing covenant"
+    }
+  ],
+  "claims": [
+    {
+      "acceptanceRequired": [
+        "Verify uniqueness, historical demurrage and replay resistance in independently accepted implementation."
+      ],
+      "authority": "none",
+      "chapterId": "aift.flight.monetary-specification",
+      "evidenceStatus": "not-actively-tested",
+      "id": "aift.claim.equal-eligibility",
+      "independentAcceptanceStatus": "not-started",
+      "kind": "constitutional-constraint",
+      "maturity": "reference-implemented",
+      "ownerRepository": "https://github.com/AIFreedomTrustFederation/Aether_Coin_biozonecurrency",
+      "sourceReferences": [
+        "https://github.com/AIFreedomTrustFederation/Aether_Coin_biozonecurrency/blob/b4f7b31b1f45450dcec8ec3a6060dab24ef948fe/MONETARY-CONSTITUTION.md"
+      ],
+      "statement": "One equal baseline entitlement per eligible person and epoch; node count cannot multiply it.",
+      "treeNodeId": "trust-systems"
+    },
+    {
+      "acceptanceRequired": [
+        "Run exact-head suite independently; verify interoperability and persistent revocation."
+      ],
+      "authority": "none",
+      "chapterId": "aift.flight.circleunchain-protocol",
+      "evidenceStatus": "not-actively-tested",
+      "id": "aift.claim.native-circle-kernel",
+      "independentAcceptanceStatus": "not-started",
+      "kind": "engineering-observation",
+      "maturity": "source-candidate",
+      "ownerRepository": "https://github.com/AIFreedomTrustFederation/Aether_Coin_biozonecurrency",
+      "sourceReferences": [
+        "https://github.com/AIFreedomTrustFederation/Aether_Coin_biozonecurrency/pull/56"
+      ],
+      "statement": "Existing CircleUnchain candidate implements bounded local signed evidence and authority, not distributed finality.",
+      "treeNodeId": "digital-networks"
+    },
+    {
+      "acceptanceRequired": [
+        "Conformance vectors for all twelve Natives, independently implemented runtimes."
+      ],
+      "authority": "none",
+      "chapterId": "aift.flight.twelve-natives",
+      "evidenceStatus": "not-actively-tested",
+      "id": "aift.claim.native-instruction-contracts",
+      "independentAcceptanceStatus": "not-started",
+      "kind": "architecture-proposal",
+      "maturity": "partial-reference",
+      "ownerRepository": "https://github.com/AIFreedomTrustFederation/Aether_Coin_biozonecurrency",
+      "sourceReferences": [
+        "https://github.com/AIFreedomTrustFederation/Aether_Coin_biozonecurrency/pull/56",
+        "https://github.com/AIFreedomTrustFederation/AI-Freedom-Trust/pull/26"
+      ],
+      "statement": "Twelve Biozoegraphic Natives require explicit input, authority, output, effect and recovery contracts.",
+      "treeNodeId": "agentic-systems"
+    },
+    {
+      "acceptanceRequired": [
+        "Independent node identities; license and dependency closure; rollback and revocation; no private-state copy."
+      ],
+      "authority": "none",
+      "chapterId": "aift.flight.holographic-inheritance",
+      "evidenceStatus": "not-actively-tested",
+      "id": "aift.claim.holographic-inheritance",
+      "independentAcceptanceStatus": "not-started",
+      "kind": "architecture-proposal",
+      "maturity": "proposed",
+      "ownerRepository": "https://github.com/AIFreedomTrustFederation/AIFT-Genesis",
+      "sourceReferences": [
+        "https://github.com/AIFreedomTrustFederation/Aether_Coin_biozonecurrency/issues/61#issuecomment-7746350412"
+      ],
+      "statement": "New nodes inherit verified structure and available scoped opportunities, not other people's private balances, secrets or grants.",
+      "treeNodeId": "new-seeds"
+    },
+    {
+      "acceptanceRequired": [
+        "Concurrent reservations, depleted pool, duplicate claim and nested budget conservation tests."
+      ],
+      "authority": "none",
+      "chapterId": "aift.flight.reverse-pyramid",
+      "evidenceStatus": "not-actively-tested",
+      "id": "aift.claim.reverse-pyramid",
+      "independentAcceptanceStatus": "not-started",
+      "kind": "architecture-proposal",
+      "maturity": "proposed",
+      "ownerRepository": "https://github.com/AIFreedomTrustFederation/Aether_Coin_biozonecurrency",
+      "sourceReferences": [
+        "https://github.com/AIFreedomTrustFederation/Aether_Coin_biozonecurrency/issues/61#issuecomment-7746350412",
+        "https://github.com/AIFreedomTrustFederation/Aether_Coin_biozonecurrency/pull/54"
+      ],
+      "statement": "Finite authorized support can flow directly to eligible emerging projects without recruitment incentives or duplicate balances.",
+      "treeNodeId": "civilization"
+    },
+    {
+      "acceptanceRequired": [
+        "Versioned integer quote tests, authenticated consent, settlement and recovery tests in research environment."
+      ],
+      "authority": "none",
+      "chapterId": "aift.flight.monetary-value-exchange",
+      "evidenceStatus": "not-actively-tested",
+      "id": "aift.claim.amve",
+      "independentAcceptanceStatus": "not-started",
+      "kind": "architecture-proposal",
+      "maturity": "proposed",
+      "ownerRepository": "https://github.com/AIFreedomTrustFederation/Aether_Coin_biozonecurrency",
+      "sourceReferences": [
+        "https://github.com/AIFreedomTrustFederation/Aether_Coin_biozonecurrency/issues/61"
+      ],
+      "statement": "Native quotes, procurement reservations and settlement must remain separate; no fabricated valuation or unfunded payment.",
+      "treeNodeId": "trust-systems"
+    },
+    {
+      "acceptanceRequired": [
+        "Independent currency isolation, duplicate person/epoch claim refusal, partial outcomes and retries."
+      ],
+      "authority": "none",
+      "chapterId": "aift.flight.monetary-value-exchange",
+      "evidenceStatus": "not-actively-tested",
+      "id": "aift.claim.co-generation",
+      "independentAcceptanceStatus": "not-started",
+      "kind": "architecture-proposal",
+      "maturity": "partial-reference",
+      "ownerRepository": "https://github.com/AIFreedomTrustFederation/Aether_Coin_biozonecurrency",
+      "sourceReferences": [
+        "https://github.com/AIFreedomTrustFederation/Aether_Coin_biozonecurrency/pull/58"
+      ],
+      "statement": "Local currencies and Federation entitlement requests use separate policy and settlement authority.",
+      "treeNodeId": "trust-systems"
+    },
+    {
+      "acceptanceRequired": [
+        "Verify exact-head executed tests, enforce dependency closure at applicable write boundaries, independently accept."
+      ],
+      "authority": "none",
+      "chapterId": "aift.flight.artifact-gateway",
+      "evidenceStatus": "not-actively-tested",
+      "id": "aift.claim.artifact-completeness",
+      "independentAcceptanceStatus": "not-started",
+      "kind": "engineering-observation",
+      "maturity": "author-reported-tested",
+      "ownerRepository": "https://github.com/AIFreedomTrustFederation/c-848263",
+      "sourceReferences": [
+        "https://github.com/AIFreedomTrustFederation/c-848263/pull/43"
+      ],
+      "statement": "Cortex V77 implements a dependency-closure candidate; manifest described as optional and mandatory coverage remains open.",
+      "treeNodeId": "governed-repositories"
+    },
+    {
+      "acceptanceRequired": [
+        "Known-answer, negative, independent interoperability and migration tests."
+      ],
+      "authority": "none",
+      "chapterId": "aift.flight.post-quantum-security",
+      "evidenceStatus": "not-actively-tested",
+      "id": "aift.claim.post-quantum-migration",
+      "independentAcceptanceStatus": "not-started",
+      "kind": "architecture-proposal",
+      "maturity": "proposed",
+      "ownerRepository": "https://github.com/AIFreedomTrustFederation/Aether_Coin_biozonecurrency",
+      "sourceReferences": [
+        "https://github.com/AIFreedomTrustFederation/Aether_Coin_biozonecurrency/pull/58"
+      ],
+      "statement": "Use reviewed established security mechanisms behind native interfaces; quantum resistance must be demonstrated, not inferred.",
+      "treeNodeId": "distributed-knowledge"
+    },
+    {
+      "acceptanceRequired": [
+        "Bind evidence to exact revision, environment, artifact digest, scope and reviewer."
+      ],
+      "authority": "none",
+      "chapterId": "aift.flight.research-commissioning",
+      "evidenceStatus": "not-actively-tested",
+      "id": "aift.claim.commissioning",
+      "independentAcceptanceStatus": "not-started",
+      "kind": "acceptance-requirement",
+      "maturity": "proposed",
+      "ownerRepository": "https://github.com/AIFreedomTrustFederation/biozone-harmony-boost",
+      "sourceReferences": [
+        "https://github.com/AIFreedomTrustFederation/biozone-harmony-boost/issues/36"
+      ],
+      "statement": "Source implementation, testing, independent acceptance, merge, deployment and commissioning are distinct evidence states.",
+      "treeNodeId": "federation-governance"
+    }
+  ],
+  "coverage": {
+    "chapterCount": 24,
+    "claimCount": 10,
+    "claimIndex": "initial-selected-claims-not-exhaustive",
+    "fullText": "The projection binds source hashes; the full Flight Paper remains authoritative in AI-Freedom-Trust."
+  },
+  "genomeId": "aift.living-genome",
+  "kind": "living-genome-manifest",
+  "provenance": {
+    "generator": "tools/generate_living_genome.py",
+    "lastGenerated": null,
+    "repository": "AIFreedomTrustFederation/AIFT-Genesis",
+    "schema": "schemas/LivingGenome.schema.json",
+    "sourceCommit": "39070879a32ed6164a302462f30fa39a1eea2107",
+    "sourceDocuments": [
+      "manifests/aetherion.flight-paper.json",
+      "manifests/aetherion.flight-paper.projection.json",
+      "manifests/tree.manifest.json",
+      "manifests/living-atlas.manifest.json"
+    ],
+    "validator": "tools/validation/validate_living_genome.py"
+  },
+  "schemaVersion": "0.1.0",
+  "source": {
+    "commit": "39070879a32ed6164a302462f30fa39a1eea2107",
+    "flightManifestSha256": "b2d807561700704b021a1618c5615e897f901aef0d392560d90714da85ba6739",
+    "gitBlob": "618eb0ea8f0cf76b87bd10fe6f1c9a2bfa5156e0",
+    "manifestPath": "manifests/aetherion.flight-paper.json",
+    "projectionPath": "manifests/aetherion.flight-paper.projection.json",
+    "projectionSha256": "9a131837b76121074edf411210df1442ecc0ab6fe434a7f4b53715ef35a66f8e",
+    "repository": "https://github.com/AIFreedomTrustFederation/AI-Freedom-Trust",
+    "schemaPath": "schemas/flight-paper.v0.schema.json",
+    "sourceMarkdownSha256": "139ac2ce7d280bc1f051b77de44e340d7b6adc92a2421149f0c4b711c8333c0d"
+  },
+  "status": "canonical-draft",
+  "title": "Aetherion Living Genome",
+  "tree": {
+    "manifest": "manifests/tree.manifest.json",
+    "mappingNodeIds": [
+      "agentic-systems",
+      "civilization",
+      "digital-networks",
+      "distributed-knowledge",
+      "federation-governance",
+      "governed-repositories",
+      "new-seeds",
+      "trust-systems"
+    ],
+    "nodeId": "living-genome"
+  },
+  "treeMappings": [
+    {
+      "claimId": "aift.claim.equal-eligibility",
+      "description": "The Living Genome claim index documents aift.claim.equal-eligibility at Tree node trust-systems.",
+      "id": "map-lg-01",
+      "relation": "documents",
+      "sourceRefs": [
+        "genesis.living-genome"
+      ],
+      "status": "active",
+      "treeNodeId": "trust-systems"
+    },
+    {
+      "claimId": "aift.claim.native-circle-kernel",
+      "description": "The Living Genome claim index documents aift.claim.native-circle-kernel at Tree node digital-networks.",
+      "id": "map-lg-02",
+      "relation": "documents",
+      "sourceRefs": [
+        "genesis.living-genome"
+      ],
+      "status": "active",
+      "treeNodeId": "digital-networks"
+    },
+    {
+      "claimId": "aift.claim.native-instruction-contracts",
+      "description": "The Living Genome claim index documents aift.claim.native-instruction-contracts at Tree node agentic-systems.",
+      "id": "map-lg-03",
+      "relation": "documents",
+      "sourceRefs": [
+        "genesis.living-genome"
+      ],
+      "status": "active",
+      "treeNodeId": "agentic-systems"
+    },
+    {
+      "claimId": "aift.claim.holographic-inheritance",
+      "description": "The Living Genome claim index documents aift.claim.holographic-inheritance at Tree node new-seeds.",
+      "id": "map-lg-04",
+      "relation": "documents",
+      "sourceRefs": [
+        "genesis.living-genome"
+      ],
+      "status": "active",
+      "treeNodeId": "new-seeds"
+    },
+    {
+      "claimId": "aift.claim.reverse-pyramid",
+      "description": "The Living Genome claim index documents aift.claim.reverse-pyramid at Tree node civilization.",
+      "id": "map-lg-05",
+      "relation": "documents",
+      "sourceRefs": [
+        "genesis.living-genome"
+      ],
+      "status": "active",
+      "treeNodeId": "civilization"
+    },
+    {
+      "claimId": "aift.claim.amve",
+      "description": "The Living Genome claim index documents aift.claim.amve at Tree node trust-systems.",
+      "id": "map-lg-06",
+      "relation": "documents",
+      "sourceRefs": [
+        "genesis.living-genome"
+      ],
+      "status": "active",
+      "treeNodeId": "trust-systems"
+    },
+    {
+      "claimId": "aift.claim.co-generation",
+      "description": "The Living Genome claim index documents aift.claim.co-generation at Tree node trust-systems.",
+      "id": "map-lg-07",
+      "relation": "documents",
+      "sourceRefs": [
+        "genesis.living-genome"
+      ],
+      "status": "active",
+      "treeNodeId": "trust-systems"
+    },
+    {
+      "claimId": "aift.claim.artifact-completeness",
+      "description": "The Living Genome claim index documents aift.claim.artifact-completeness at Tree node governed-repositories.",
+      "id": "map-lg-08",
+      "relation": "documents",
+      "sourceRefs": [
+        "genesis.living-genome"
+      ],
+      "status": "active",
+      "treeNodeId": "governed-repositories"
+    },
+    {
+      "claimId": "aift.claim.post-quantum-migration",
+      "description": "The Living Genome claim index documents aift.claim.post-quantum-migration at Tree node distributed-knowledge.",
+      "id": "map-lg-09",
+      "relation": "documents",
+      "sourceRefs": [
+        "genesis.living-genome"
+      ],
+      "status": "active",
+      "treeNodeId": "distributed-knowledge"
+    },
+    {
+      "claimId": "aift.claim.commissioning",
+      "description": "The Living Genome claim index documents aift.claim.commissioning at Tree node federation-governance.",
+      "id": "map-lg-10",
+      "relation": "documents",
+      "sourceRefs": [
+        "genesis.living-genome"
+      ],
+      "status": "active",
+      "treeNodeId": "federation-governance"
+    }
+  ]
+}

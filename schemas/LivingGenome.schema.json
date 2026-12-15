@@ -1,0 +1,161 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Aetherion Living Genome Manifest",
+  "type": "object",
+  "required": [
+    "kind",
+    "schemaVersion",
+    "genomeId",
+    "title",
+    "status",
+    "source",
+    "authority",
+    "coverage",
+    "chapters",
+    "claims",
+    "treeMappings",
+    "tree",
+    "atlas",
+    "provenance"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "kind": {"const": "living-genome-manifest"},
+    "schemaVersion": {"const": "0.1.0"},
+    "genomeId": {"type": "string", "minLength": 1},
+    "title": {"type": "string", "minLength": 1},
+    "status": {"enum": ["draft", "canonical-draft", "active", "deprecated"]},
+    "source": {
+      "type": "object",
+      "required": ["repository", "manifestPath", "schemaPath", "commit", "gitBlob", "projectionPath", "projectionSha256", "flightManifestSha256", "sourceMarkdownSha256"],
+      "additionalProperties": false,
+      "properties": {
+        "repository": {"type": "string", "minLength": 1},
+        "manifestPath": {"type": "string", "minLength": 1},
+        "schemaPath": {"type": "string", "minLength": 1},
+        "commit": {"type": "string", "minLength": 7},
+        "gitBlob": {"type": "string", "minLength": 40},
+        "projectionPath": {"type": "string", "minLength": 1},
+        "projectionSha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+        "flightManifestSha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+        "sourceMarkdownSha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"}
+      }
+    },
+    "authority": {
+      "type": "object",
+      "required": ["ratifiedAmendment", "executionAuthorized", "monetaryActivation", "productionCertified"],
+      "additionalProperties": false,
+      "properties": {
+        "ratifiedAmendment": {"const": false},
+        "executionAuthorized": {"const": false},
+        "monetaryActivation": {"const": false},
+        "productionCertified": {"const": false}
+      }
+    },
+    "coverage": {
+      "type": "object",
+      "required": ["chapterCount", "claimCount", "claimIndex", "fullText"],
+      "additionalProperties": false,
+      "properties": {
+        "chapterCount": {"type": "integer", "minimum": 1},
+        "claimCount": {"type": "integer", "minimum": 1},
+        "claimIndex": {"type": "string", "minLength": 1},
+        "fullText": {"type": "string", "minLength": 1}
+      }
+    },
+    "chapters": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "number", "title", "sourceChapterId", "markdownSha256"],
+        "additionalProperties": false,
+        "properties": {
+          "id": {"type": "string", "minLength": 1},
+          "number": {"type": "integer", "minimum": 1},
+          "title": {"type": "string", "minLength": 1},
+          "sourceChapterId": {"type": "string", "minLength": 1},
+          "markdownSha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"}
+        }
+      }
+    },
+    "claims": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "id", "chapterId", "statement", "kind", "maturity", "ownerRepository",
+          "sourceReferences", "acceptanceRequired", "authority", "evidenceStatus",
+          "independentAcceptanceStatus", "treeNodeId"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": {"type": "string", "minLength": 1},
+          "chapterId": {"type": "string", "minLength": 1},
+          "statement": {"type": "string", "minLength": 1},
+          "kind": {"type": "string", "minLength": 1},
+          "maturity": {"type": "string", "minLength": 1},
+          "ownerRepository": {"type": "string", "minLength": 1},
+          "sourceReferences": {"type": "array", "items": {"type": "string"}, "minItems": 1},
+          "acceptanceRequired": {"type": "array", "items": {"type": "string"}, "minItems": 1},
+          "authority": {"type": "string", "const": "none"},
+          "evidenceStatus": {"enum": ["not-started", "not-actively-tested", "local-observation", "independent-review-pending", "accepted"]},
+          "independentAcceptanceStatus": {"enum": ["not-started", "pending", "accepted", "rejected"]},
+          "treeNodeId": {"type": "string", "minLength": 1}
+        }
+      }
+    },
+    "treeMappings": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "claimId", "treeNodeId", "relation", "status", "sourceRefs", "description"],
+        "additionalProperties": false,
+        "properties": {
+          "id": {"type": "string", "minLength": 1},
+          "claimId": {"type": "string", "minLength": 1},
+          "treeNodeId": {"type": "string", "minLength": 1},
+          "relation": {"enum": ["documents", "implements", "expresses", "presents", "supports", "governs", "researches", "instantiates"]},
+          "status": {"enum": ["draft", "active", "deprecated"]},
+          "sourceRefs": {"type": "array", "items": {"type": "string"}, "minItems": 1},
+          "description": {"type": "string", "minLength": 1}
+        }
+      }
+    },
+    "tree": {
+      "type": "object",
+      "required": ["manifest", "nodeId", "mappingNodeIds"],
+      "additionalProperties": false,
+      "properties": {
+        "manifest": {"type": "string", "minLength": 1},
+        "nodeId": {"type": "string", "minLength": 1},
+        "mappingNodeIds": {"type": "array", "items": {"type": "string"}, "minItems": 1}
+      }
+    },
+    "atlas": {
+      "type": "object",
+      "required": ["manifest", "entityId"],
+      "additionalProperties": false,
+      "properties": {
+        "manifest": {"type": "string", "minLength": 1},
+        "entityId": {"type": "string", "minLength": 1}
+      }
+    },
+    "provenance": {
+      "type": "object",
+      "required": ["repository", "schema", "validator", "generator", "sourceCommit", "lastGenerated", "sourceDocuments"],
+      "additionalProperties": false,
+      "properties": {
+        "repository": {"type": "string", "minLength": 1},
+        "schema": {"type": "string", "minLength": 1},
+        "validator": {"type": "string", "minLength": 1},
+        "generator": {"type": "string", "minLength": 1},
+        "sourceCommit": {"type": "string", "minLength": 7},
+        "lastGenerated": {"type": ["string", "null"]},
+        "sourceDocuments": {"type": "array", "items": {"type": "string"}, "minItems": 1}
+      }
+    }
+  }
+}
