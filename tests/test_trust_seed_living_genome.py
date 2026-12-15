@@ -96,6 +96,29 @@ class TrustSeedLivingGenomeTests(unittest.TestCase):
             self.assertEqual(sha256(trust / "living-genome.manifest.json"), old_sha)
             self.assertEqual(run_tool("verify", "--trust", str(trust)).returncode, 0)
 
+    def test_revocation_then_rollback_recovers(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            trust = make_trust(Path(tmp))
+            self.assertEqual(run_tool("init", "--trust", str(trust), "--manifest", str(MANIFEST), "--schema", str(SCHEMA)).returncode, 0)
+            old_sha = sha256(trust / "living-genome.manifest.json")
+            updated = load(MANIFEST)
+            updated["title"] = "Aetherion Living Genome (revocation test)"
+            updated_path = Path(tmp) / "updated.json"
+            updated_path.write_text(json.dumps(updated), encoding="utf-8")
+            update = run_tool("update", "--trust", str(trust), "--manifest", str(updated_path), "--schema", str(SCHEMA))
+            self.assertEqual(update.returncode, 0, update.stderr)
+            update_id = hashlib.sha256(sha256(trust / "living-genome.manifest.json").encode()).hexdigest()[:16]
+            revoked = run_tool("revoke", "--trust", str(trust), "--reason", "acceptance revocation test")
+            self.assertEqual(revoked.returncode, 0, revoked.stderr)
+            failed = run_tool("verify", "--trust", str(trust))
+            self.assertNotEqual(failed.returncode, 0)
+            self.assertIn("revoked", failed.stderr)
+            rolled_back = run_tool("rollback", "--trust", str(trust), "--update-id", update_id)
+            self.assertEqual(rolled_back.returncode, 0, rolled_back.stderr)
+            self.assertEqual(sha256(trust / "living-genome.manifest.json"), old_sha)
+            self.assertFalse((trust / "REVOKED.json").exists())
+            self.assertEqual(run_tool("verify", "--trust", str(trust)).returncode, 0)
+
     def test_private_record_is_rejected(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
             trust = make_trust(Path(tmp))
