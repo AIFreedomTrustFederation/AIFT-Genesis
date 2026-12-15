@@ -179,6 +179,12 @@
       "label": "Capital City Provisions Repository",
       "uri": "https://github.com/AIFreedomTrustFederation/capital-city-provisions",
       "type": "public-repository"
+    },
+    {
+      "id": "genesis.living-genome",
+      "label": "Aetherion Living Genome manifest",
+      "uri": "manifests/living-genome.manifest.json",
+      "type": "repository-document"
     }
   ],
   "entities": [
@@ -191,7 +197,11 @@
       "status": "active-foundation",
       "visibility": "public",
       "evidenceStatus": "public-repository",
-      "sourceRefs": ["genesis.readme", "genesis.living-atlas", "genesis.tree"],
+      "sourceRefs": [
+        "genesis.readme",
+        "genesis.living-atlas",
+        "genesis.tree"
+      ],
       "links": [
         {
           "label": "Repository",
@@ -199,7 +209,13 @@
           "type": "repository"
         }
       ],
-      "tags": ["genesis", "schemas", "manifests", "tree", "atlas"],
+      "tags": [
+        "genesis",
+        "schemas",
+        "manifests",
+        "tree",
+        "atlas"
+      ],
       "metadata": {
         "claimBoundary": "Defines canonical contracts and doctrine; does not operate every downstream system."
       }
@@ -213,7 +229,10 @@
       "status": "active-foundation",
       "visibility": "public",
       "evidenceStatus": "public-repository",
-      "sourceRefs": ["forge.readme", "portal.public-repo-inventory"],
+      "sourceRefs": [
+        "forge.readme",
+        "portal.public-repo-inventory"
+      ],
       "links": [
         {
           "label": "Repository",
@@ -221,7 +240,13 @@
           "type": "repository"
         }
       ],
-      "tags": ["forge", "engine", "agents", "software", "infrastructure"],
+      "tags": [
+        "forge",
+        "engine",
+        "agents",
+        "software",
+        "infrastructure"
+      ],
       "metadata": {
         "claimBoundary": "Foundation and reusable engine work; no stable release or audited security status is claimed here."
       }
@@ -235,7 +260,11 @@
       "status": "active",
       "visibility": "public",
       "evidenceStatus": "public-pages",
-      "sourceRefs": ["portal.readme", "portal.status", "portal.public-repo-inventory"],
+      "sourceRefs": [
+        "portal.readme",
+        "portal.status",
+        "portal.public-repo-inventory"
+      ],
       "links": [
         {
           "label": "Repository",
@@ -248,7 +277,12 @@
           "type": "site"
         }
       ],
-      "tags": ["portal", "public", "documentation", "tree-explorer"],
+      "tags": [
+        "portal",
+        "public",
+        "documentation",
+        "tree-explorer"
+      ],
       "metadata": {
         "claimBoundary": "Public orientation surface; the portal returns readers to the repositories that own deeper authority."
       }
@@ -262,7 +296,10 @@
       "status": "active-research",
       "visibility": "public",
       "evidenceStatus": "public-research-package",
-      "sourceRefs": ["ai-freedom-trust.readme", "ai-freedom-trust.status"],
+      "sourceRefs": [
+        "ai-freedom-trust.readme",
+        "ai-freedom-trust.status"
+      ],
       "links": [
         {
           "label": "Repository",
@@ -270,7 +307,13 @@
           "type": "repository"
         }
       ],
-      "tags": ["doctrine", "research", "aethercore", "aetherion", "publications"],
+      "tags": [
+        "doctrine",
+        "research",
+        "aethercore",
+        "aetherion",
+        "publications"
+      ],
       "metadata": {
         "claimBoundary": "Exploratory research and doctrine are public but do not prove all Federation claims."
       }
@@ -284,7 +327,10 @@
       "status": "active",
       "visibility": "public",
       "evidenceStatus": "public-repository",
-      "sourceRefs": ["portal.public-repo-inventory", "vps.repo"],
+      "sourceRefs": [
+        "portal.public-repo-inventory",
+        "vps.repo"
+      ],
       "links": [
         {
           "label": "Repository",
@@ -292,7 +338,12 @@
           "type": "repository"
         }
       ],
-      "tags": ["infrastructure", "hosting", "provider-node", "deployment"],
+      "tags": [
+        "infrastructure",
+        "hosting",
+        "provider-node",
+        "deployment"
+      ],
       "metadata": {
         "claimBoundary": "Infrastructure foundation; live runtime state belongs in a future Runtime overlay."
       }
@@ -306,7 +357,10 @@
       "status": "active-protocol",
       "visibility": "public",
       "evidenceStatus": "public-repository",
-      "sourceRefs": ["portal.public-repo-inventory", "aether-coin.repo"],
+      "sourceRefs": [
+        "portal.public-repo-inventory",
+        "aether-coin.repo"
+      ],
       "links": [
         {
           "label": "Repository",
@@ -314,7 +368,13 @@
           "type": "repository"
         }
       ],
-      "tags": ["aetherion", "wallet", "value", "stewardship", "ai"],
+      "tags": [
+        "aetherion",
+        "wallet",
+        "value",
+        "stewardship",
+        "ai"
+      ],
       "metadata": {
         "claimBoundary": "Protocol and wallet research; no custody, financial, legal, or audited security claim is implied."
       }
@@ -328,7 +388,10 @@
       "status": "active-product",
       "visibility": "public",
       "evidenceStatus": "public-repository",
-      "sourceRefs": ["portal.public-repo-inventory", "capital-city-provisions.repo"],
+      "sourceRefs": [
+        "portal.public-repo-inventory",
+        "capital-city-provisions.repo"
+      ],
       "links": [
         {
           "label": "Repository",
@@ -336,7 +399,12 @@
           "type": "repository"
         }
       ],
-      "tags": ["applied-systems", "business", "operations", "customer-trust"],
+      "tags": [
+        "applied-systems",
+        "business",
+        "operations",
+        "customer-trust"
+      ],
       "metadata": {
         "claimBoundary": "Applied software and operations surface; public records do not verify live revenue or order volume."
       }
@@ -350,7 +418,10 @@
       "status": "conceptual-draft",
       "visibility": "public",
       "evidenceStatus": "public-document",
-      "sourceRefs": ["ai-freedom-trust.readme", "ai-freedom-trust.flight-paper"],
+      "sourceRefs": [
+        "ai-freedom-trust.readme",
+        "ai-freedom-trust.flight-paper"
+      ],
       "links": [
         {
           "label": "PDF",
@@ -358,7 +429,13 @@
           "type": "artifact"
         }
       ],
-      "tags": ["aetherion", "publication", "post-quantum", "ai", "doctrine"],
+      "tags": [
+        "aetherion",
+        "publication",
+        "post-quantum",
+        "ai",
+        "doctrine"
+      ],
       "metadata": {
         "claimBoundary": "Conceptual, philosophical, technical, governance, and ecosystem architecture draft."
       }
@@ -389,7 +466,12 @@
           "type": "source"
         }
       ],
-      "tags": ["research", "empirical", "trust", "review"],
+      "tags": [
+        "research",
+        "empirical",
+        "trust",
+        "review"
+      ],
       "metadata": {
         "claimBoundary": "Exploratory and awaiting external review; no formal peer review or causal proof is claimed."
       }
@@ -403,7 +485,12 @@
       "status": "public-preview",
       "visibility": "public",
       "evidenceStatus": "public-pages",
-      "sourceRefs": ["portal.readme", "portal.status", "genesis.tree", "forge.readme"],
+      "sourceRefs": [
+        "portal.readme",
+        "portal.status",
+        "genesis.tree",
+        "forge.readme"
+      ],
       "links": [
         {
           "label": "Public Explorer",
@@ -411,9 +498,59 @@
           "type": "site"
         }
       ],
-      "tags": ["tree-explorer", "public-preview", "forge-engine", "genesis-manifest"],
+      "tags": [
+        "tree-explorer",
+        "public-preview",
+        "forge-engine",
+        "genesis-manifest"
+      ],
       "metadata": {
         "claimBoundary": "Public preview over canonical Genesis data; it is not itself a canonical graph source."
+      }
+    },
+    {
+      "id": "publication-living-genome",
+      "type": "publication",
+      "label": "Aetherion Living Genome",
+      "shortLabel": "Living Genome",
+      "description": "Machine-readable Living Genome manifest integrating the Aetherion Flight Paper into Genesis with source-pinned projections, claim-to-Tree mappings, and explicit evidence/independent-acceptance boundaries.",
+      "status": "active-research",
+      "visibility": "public",
+      "evidenceStatus": "public-research-package",
+      "sourceRefs": [
+        "genesis.living-genome",
+        "ai-freedom-trust.flight-paper"
+      ],
+      "links": [
+        {
+          "label": "Living Genome manifest",
+          "uri": "https://github.com/AIFreedomTrustFederation/AIFT-Genesis/blob/main/manifests/living-genome.manifest.json",
+          "type": "repository"
+        }
+      ],
+      "tags": [
+        "living-genome",
+        "flight-paper",
+        "doctrine",
+        "integration"
+      ],
+      "metadata": {
+        "documentId": "aif0000000000000000000000000000000",
+        "edition": "Second Genesis",
+        "sourceRepository": "https://github.com/AIFreedomTrustFederation/AI-Freedom-Trust",
+        "sourceCommit": "39070879a32ed6164a302462f30fa39a1eea2107",
+        "chapterCount": 24,
+        "claimCount": 10,
+        "projectionSha256": "b2d807561700704b021a1618c5615e897f901aef0d392560d90714da85ba6739",
+        "authority": {
+          "ratifiedAmendment": false,
+          "executionAuthorized": false,
+          "monetaryActivation": false,
+          "productionCertified": false
+        },
+        "evidenceStatus": "not-actively-tested",
+        "independentAcceptanceStatus": "not-started",
+        "claimBoundary": "The Living Genome indexes and integrates claims; it does not certify or activate them."
       }
     }
   ],
@@ -425,7 +562,9 @@
       "relation": "governs",
       "status": "active",
       "description": "Genesis defines trust seed schemas, templates, governance doctrine, and inheritance rules that support trust-system instantiation.",
-      "sourceRefs": ["genesis.readme"]
+      "sourceRefs": [
+        "genesis.readme"
+      ]
     },
     {
       "id": "map-genesis-governed-repositories",
@@ -434,7 +573,10 @@
       "relation": "implements",
       "status": "active",
       "description": "Genesis carries machine-readable manifests, schemas, and provenance conventions for governed repository inheritance.",
-      "sourceRefs": ["genesis.readme", "genesis.tree"]
+      "sourceRefs": [
+        "genesis.readme",
+        "genesis.tree"
+      ]
     },
     {
       "id": "map-genesis-artificial-intelligence",
@@ -443,7 +585,9 @@
       "relation": "governs",
       "status": "active",
       "description": "Genesis contains AI stewardship doctrine and local-first boundaries for how AI participation is inherited by trust seeds.",
-      "sourceRefs": ["genesis.readme"]
+      "sourceRefs": [
+        "genesis.readme"
+      ]
     },
     {
       "id": "map-forge-software",
@@ -452,7 +596,9 @@
       "relation": "implements",
       "status": "active",
       "description": "Forge provides reusable software foundations, package boundaries, and Explorer engine behavior.",
-      "sourceRefs": ["forge.readme"]
+      "sourceRefs": [
+        "forge.readme"
+      ]
     },
     {
       "id": "map-forge-governed-repositories",
@@ -461,7 +607,10 @@
       "relation": "supports",
       "status": "active",
       "description": "Forge documents repository, build, release, package, and agentic infrastructure patterns for Federation repositories.",
-      "sourceRefs": ["forge.readme", "portal.public-repo-inventory"]
+      "sourceRefs": [
+        "forge.readme",
+        "portal.public-repo-inventory"
+      ]
     },
     {
       "id": "map-forge-artificial-intelligence",
@@ -470,7 +619,9 @@
       "relation": "supports",
       "status": "active",
       "description": "Forge records agentic infrastructure language and AI governance boundaries for reusable software workflows.",
-      "sourceRefs": ["forge.readme"]
+      "sourceRefs": [
+        "forge.readme"
+      ]
     },
     {
       "id": "map-portal-digital-networks",
@@ -479,7 +630,10 @@
       "relation": "presents",
       "status": "active",
       "description": "The public portal presents Federation documentation and the Tree Explorer through GitHub Pages.",
-      "sourceRefs": ["portal.readme", "portal.status"]
+      "sourceRefs": [
+        "portal.readme",
+        "portal.status"
+      ]
     },
     {
       "id": "map-portal-distributed-knowledge",
@@ -488,7 +642,9 @@
       "relation": "presents",
       "status": "active",
       "description": "The public portal orients visitors across distinct Federation repositories without becoming their source of truth.",
-      "sourceRefs": ["portal.readme"]
+      "sourceRefs": [
+        "portal.readme"
+      ]
     },
     {
       "id": "map-ai-trust-distributed-knowledge",
@@ -497,7 +653,10 @@
       "relation": "documents",
       "status": "active",
       "description": "AI-Freedom-Trust publishes doctrine, research, PDFs, review packets, and source summaries as public knowledge artifacts.",
-      "sourceRefs": ["ai-freedom-trust.readme", "ai-freedom-trust.status"]
+      "sourceRefs": [
+        "ai-freedom-trust.readme",
+        "ai-freedom-trust.status"
+      ]
     },
     {
       "id": "map-ai-trust-artificial-intelligence",
@@ -506,7 +665,9 @@
       "relation": "documents",
       "status": "active",
       "description": "AI-Freedom-Trust publishes AI Freedom Trust doctrine, research framing, and Aetherion materials involving AI systems and governance.",
-      "sourceRefs": ["ai-freedom-trust.readme"]
+      "sourceRefs": [
+        "ai-freedom-trust.readme"
+      ]
     },
     {
       "id": "map-vps-digital-networks",
@@ -515,7 +676,10 @@
       "relation": "supports",
       "status": "active",
       "description": "VPS is the public infrastructure lane for app foundry, provider network, naming, routing, and deployment foundations.",
-      "sourceRefs": ["portal.public-repo-inventory", "vps.repo"]
+      "sourceRefs": [
+        "portal.public-repo-inventory",
+        "vps.repo"
+      ]
     },
     {
       "id": "map-aether-coin-aetherion",
@@ -524,7 +688,10 @@
       "relation": "instantiates",
       "status": "active",
       "description": "Aether_Coin_biozonecurrency is a public stewardship repository for Aetherion wallet and regenerative value protocol research.",
-      "sourceRefs": ["portal.public-repo-inventory", "aether-coin.repo"]
+      "sourceRefs": [
+        "portal.public-repo-inventory",
+        "aether-coin.repo"
+      ]
     },
     {
       "id": "map-aether-coin-artificial-intelligence",
@@ -533,7 +700,10 @@
       "relation": "expresses",
       "status": "active",
       "description": "The repository is described publicly as AI-guided digital stewardship and wallet intelligence research, without implying autonomous custody.",
-      "sourceRefs": ["portal.public-repo-inventory", "aether-coin.repo"]
+      "sourceRefs": [
+        "portal.public-repo-inventory",
+        "aether-coin.repo"
+      ]
     },
     {
       "id": "map-capital-city-trust-systems",
@@ -542,7 +712,10 @@
       "relation": "instantiates",
       "status": "active",
       "description": "Capital City Provisions is an applied business lane for customer operations and accountable workflow proof-of-work.",
-      "sourceRefs": ["portal.public-repo-inventory", "capital-city-provisions.repo"]
+      "sourceRefs": [
+        "portal.public-repo-inventory",
+        "capital-city-provisions.repo"
+      ]
     },
     {
       "id": "map-flight-paper-aetherion",
@@ -551,7 +724,10 @@
       "relation": "documents",
       "status": "active",
       "description": "The Aetherion Flight Paper is a public conceptual and architectural draft for the Aetherion vision.",
-      "sourceRefs": ["ai-freedom-trust.flight-paper", "ai-freedom-trust.readme"]
+      "sourceRefs": [
+        "ai-freedom-trust.flight-paper",
+        "ai-freedom-trust.readme"
+      ]
     },
     {
       "id": "map-flight-paper-artificial-intelligence",
@@ -560,7 +736,9 @@
       "relation": "documents",
       "status": "active",
       "description": "The Aetherion Flight Paper discusses AI modules and governance concerns as conceptual architecture, not as deployed AI infrastructure.",
-      "sourceRefs": ["ai-freedom-trust.flight-paper"]
+      "sourceRefs": [
+        "ai-freedom-trust.flight-paper"
+      ]
     },
     {
       "id": "map-empirical-paper-trust-systems",
@@ -569,7 +747,10 @@
       "relation": "researches",
       "status": "active",
       "description": "The AetherCore empirical paper researches trust-density patterns with explicit exploratory and review limitations.",
-      "sourceRefs": ["ai-freedom-trust.empirical-paper", "ai-freedom-trust.status"]
+      "sourceRefs": [
+        "ai-freedom-trust.empirical-paper",
+        "ai-freedom-trust.status"
+      ]
     },
     {
       "id": "map-tree-explorer-distributed-knowledge",
@@ -578,7 +759,11 @@
       "relation": "presents",
       "status": "active",
       "description": "Tree Explorer v1 publicly presents canonical Genesis graph knowledge through a reusable Forge engine.",
-      "sourceRefs": ["portal.readme", "genesis.tree", "forge.readme"]
+      "sourceRefs": [
+        "portal.readme",
+        "genesis.tree",
+        "forge.readme"
+      ]
     },
     {
       "id": "map-tree-explorer-governed-repositories",
@@ -587,7 +772,35 @@
       "relation": "presents",
       "status": "active",
       "description": "Tree Explorer v1 demonstrates the separation between canonical Genesis data, Forge engine behavior, and portal composition.",
-      "sourceRefs": ["portal.readme", "genesis.tree", "forge.readme"]
+      "sourceRefs": [
+        "portal.readme",
+        "genesis.tree",
+        "forge.readme"
+      ]
+    },
+    {
+      "id": "map-living-genome-publication",
+      "treeNodeId": "living-genome",
+      "atlasEntityId": "publication-living-genome",
+      "relation": "documents",
+      "status": "active",
+      "description": "The Aetherion Living Genome is a public-research package that documents and integrates the Flight Paper into Genesis.",
+      "sourceRefs": [
+        "genesis.living-genome",
+        "ai-freedom-trust.flight-paper"
+      ]
+    },
+    {
+      "id": "map-flight-paper-living-genome",
+      "treeNodeId": "living-genome",
+      "atlasEntityId": "publication-aetherion-flight-paper",
+      "relation": "implements",
+      "status": "active",
+      "description": "The Aetherion Flight Paper is the upstream source document implemented by the Living Genome manifest.",
+      "sourceRefs": [
+        "ai-freedom-trust.flight-paper",
+        "genesis.living-genome"
+      ]
     }
   ],
   "provenance": {
@@ -598,7 +811,8 @@
       "civilization/LIVING_ATLAS.md",
       "README.md",
       "manifests/tree.manifest.json",
-      "https://github.com/AIFreedomTrustFederation/www.aifreedomtrust.com/blob/main/docs/public-repo-inventory.md"
+      "https://github.com/AIFreedomTrustFederation/www.aifreedomtrust.com/blob/main/docs/public-repo-inventory.md",
+      "manifests/living-genome.manifest.json"
     ],
     "lastUpdated": null,
     "sourceCommit": null

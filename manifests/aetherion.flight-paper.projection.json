@@ -1,0 +1,332 @@
+{
+  "authority": {
+    "executionAuthorized": false,
+    "monetaryActivation": false,
+    "productionCertified": false,
+    "ratifiedAmendment": false
+  },
+  "chapters": [
+    {
+      "id": "aift.flight.constitutional-roots",
+      "markdownSha256": "d3dc72308909b782cc4ee0bf6d329f9ea43b00e8b20bbf8fa8424132a8afa914",
+      "number": 1,
+      "title": "Constitutional roots and the living architecture"
+    },
+    {
+      "id": "aift.flight.twelve-natives",
+      "markdownSha256": "e5433f75c63604c2647252d4f14e1fd5d71e7fe4991bc8a1bff8c13621bec9f8",
+      "number": 2,
+      "title": "Twelve living operations"
+    },
+    {
+      "id": "aift.flight.living-spectrum",
+      "markdownSha256": "88977658a70de7c21427f90811b33a33e816ede7dc1fb402e1beb1c1968cd3a6",
+      "number": 3,
+      "title": "The Living Spectrum and the restorative economy"
+    },
+    {
+      "id": "aift.flight.federation-organs",
+      "markdownSha256": "5653b15dcc9abef6772c329f196c58cb3f650f2a67d47822ce1460916fda04b2",
+      "number": 4,
+      "title": "A Federation of living organs"
+    },
+    {
+      "id": "aift.flight.sovereign-security",
+      "markdownSha256": "4715736814d0ebe03dc91abe3b1036e14819b676c0cfb4320806261d1d041342",
+      "number": 5,
+      "title": "Sovereign security and release discipline"
+    },
+    {
+      "id": "aift.flight.implementation-generations",
+      "markdownSha256": "3c7490cccd11d6cfde377d306a33c68ac06a807826705ceb7dce8b3559942751",
+      "number": 6,
+      "title": "Implementation generations"
+    },
+    {
+      "id": "aift.flight.executable-architecture",
+      "markdownSha256": "8babac5c0fd5c16c934aa3e50e188138c528c68bc6c96bcfdbcc66d10a392843",
+      "number": 7,
+      "title": "Sovereignty as an executable architecture"
+    },
+    {
+      "id": "aift.flight.native-intelligence",
+      "markdownSha256": "03d3f1ac5d3b7534456617d614e4af6276cc5430d9f391da37435b142ed39989",
+      "number": 8,
+      "title": "Native intelligence and Monolithic0de"
+    },
+    {
+      "id": "aift.flight.artifact-gateway",
+      "markdownSha256": "0a5f9a3d2649fbf75f2fc08b31eb1e378daeff9c3f22ba594369e60d73889679",
+      "number": 9,
+      "title": "Authority, the Universal Federation Artifact Gateway and living execution"
+    },
+    {
+      "id": "aift.flight.nervous-system",
+      "markdownSha256": "fcdf4ebce7b01872e3678195dd27e429ec641c763a35c0b9a31142f5742c7e04",
+      "number": 10,
+      "title": "The Federation Nervous System, Living Memory and Observatory"
+    },
+    {
+      "id": "aift.flight.identity-communications",
+      "markdownSha256": "9cc619a0aefbad9fd161e8e1e6c6175b7e77ef74056c77e276c24bc37e5eb027",
+      "number": 11,
+      "title": "Identity, communications and provider independence"
+    },
+    {
+      "id": "aift.flight.constitutional-philosophy",
+      "markdownSha256": "5b57f2ca335a09f4100e2dec3d28ff7bbc7f3db24bbdfd80f8d2046b96d2d902",
+      "number": 12,
+      "title": "Constitutional philosophy: relationship without domination"
+    },
+    {
+      "id": "aift.flight.circleunchain-protocol",
+      "markdownSha256": "02a4702b4cf60508e23386ef92cfba31a5fcdbe6052b499574eb48989db1ac38",
+      "number": 13,
+      "title": "CircleUnchain: reference protocol and state model"
+    },
+    {
+      "id": "aift.flight.harmony-finality",
+      "markdownSha256": "8453344da509ef9c78fb14ad27f7ceb567e28d1b7c03a5ca72c01e083988e686",
+      "number": 14,
+      "title": "Harmony, finality and distributed stewardship"
+    },
+    {
+      "id": "aift.flight.monetary-specification",
+      "markdownSha256": "0902dd035eeb100072d92ba21328011ddb41c6bcd2663644eb98564e7d306576",
+      "number": 15,
+      "title": "Monetary specification: abundance under constitutional discipline"
+    },
+    {
+      "id": "aift.flight.holographic-inheritance",
+      "markdownSha256": "0cbf3969a86fff540b001516f7e5abbea5cf01cf22da7695a1e41ecd1c710042",
+      "number": 16,
+      "title": "Holographic Sovereign Inheritance: Worlds Within Worlds"
+    },
+    {
+      "id": "aift.flight.reverse-pyramid",
+      "markdownSha256": "6233cf3f9e2382ed18a002161438cdb36fe87a5e030d6808221e5b05be4d1731",
+      "number": 17,
+      "title": "The Reverse Pyramid Economy and recursive Living Treasury"
+    },
+    {
+      "id": "aift.flight.monetary-value-exchange",
+      "markdownSha256": "9f72846d658aef17a5572d214c23f00fd2440699019fbc98e8cc1df70c43e48d",
+      "number": 18,
+      "title": "Aetherion Monetary Value Exchange and Universal Sovereign Generation"
+    },
+    {
+      "id": "aift.flight.post-quantum-security",
+      "markdownSha256": "dff628190c8a51e131c2a4f4036a2686d71cc16e495a8bfb58cce6a3d704eca1",
+      "number": 19,
+      "title": "Post-quantum security and threat model"
+    },
+    {
+      "id": "aift.flight.privacy-portability",
+      "markdownSha256": "68a9d697e858f1f10bd20e5e1d0607eae8ec3c5d38f384535ac921ab1af537c8",
+      "number": 20,
+      "title": "Human identity, privacy, memory and portable infrastructure"
+    },
+    {
+      "id": "aift.flight.governance-accountability",
+      "markdownSha256": "0c8c69846f61354327a972bd685b95e0e07b4c2f344b806a0566457215265baa",
+      "number": 21,
+      "title": "Governance, law and social accountability"
+    },
+    {
+      "id": "aift.flight.research-commissioning",
+      "markdownSha256": "9099629c06cfba22293ba215dbbb9d8885d9c7db4092c4543ef079253adeb8e0",
+      "number": 22,
+      "title": "Research, commissioning and measurable success"
+    },
+    {
+      "id": "aift.flight.glossary",
+      "markdownSha256": "a4586de1789158e679d6b5251211e65f66aae048999ce7a3fcc15769f273f973",
+      "number": 23,
+      "title": "Glossary and boundaries"
+    },
+    {
+      "id": "aift.flight.continuing-covenant",
+      "markdownSha256": "c8e0ecb1307f00e0cea642a4f206047b4eb550e123084b63334b56183c50077f",
+      "number": 24,
+      "title": "The continuing covenant"
+    }
+  ],
+  "claims": [
+    {
+      "acceptanceRequired": [
+        "Verify uniqueness, historical demurrage and replay resistance in independently accepted implementation."
+      ],
+      "authority": "none",
+      "chapterId": "aift.flight.monetary-specification",
+      "id": "aift.claim.equal-eligibility",
+      "kind": "constitutional-constraint",
+      "maturity": "reference-implemented",
+      "ownerRepository": "https://github.com/AIFreedomTrustFederation/Aether_Coin_biozonecurrency",
+      "sourceReferences": [
+        "https://github.com/AIFreedomTrustFederation/Aether_Coin_biozonecurrency/blob/b4f7b31b1f45450dcec8ec3a6060dab24ef948fe/MONETARY-CONSTITUTION.md"
+      ],
+      "statement": "One equal baseline entitlement per eligible person and epoch; node count cannot multiply it."
+    },
+    {
+      "acceptanceRequired": [
+        "Run exact-head suite independently; verify interoperability and persistent revocation."
+      ],
+      "authority": "none",
+      "chapterId": "aift.flight.circleunchain-protocol",
+      "id": "aift.claim.native-circle-kernel",
+      "kind": "engineering-observation",
+      "maturity": "source-candidate",
+      "ownerRepository": "https://github.com/AIFreedomTrustFederation/Aether_Coin_biozonecurrency",
+      "sourceReferences": [
+        "https://github.com/AIFreedomTrustFederation/Aether_Coin_biozonecurrency/pull/56"
+      ],
+      "statement": "Existing CircleUnchain candidate implements bounded local signed evidence and authority, not distributed finality."
+    },
+    {
+      "acceptanceRequired": [
+        "Conformance vectors for all twelve Natives, independently implemented runtimes."
+      ],
+      "authority": "none",
+      "chapterId": "aift.flight.twelve-natives",
+      "id": "aift.claim.native-instruction-contracts",
+      "kind": "architecture-proposal",
+      "maturity": "partial-reference",
+      "ownerRepository": "https://github.com/AIFreedomTrustFederation/Aether_Coin_biozonecurrency",
+      "sourceReferences": [
+        "https://github.com/AIFreedomTrustFederation/Aether_Coin_biozonecurrency/pull/56",
+        "https://github.com/AIFreedomTrustFederation/AI-Freedom-Trust/pull/26"
+      ],
+      "statement": "Twelve Biozoegraphic Natives require explicit input, authority, output, effect and recovery contracts."
+    },
+    {
+      "acceptanceRequired": [
+        "Independent node identities; license and dependency closure; rollback and revocation; no private-state copy."
+      ],
+      "authority": "none",
+      "chapterId": "aift.flight.holographic-inheritance",
+      "id": "aift.claim.holographic-inheritance",
+      "kind": "architecture-proposal",
+      "maturity": "proposed",
+      "ownerRepository": "https://github.com/AIFreedomTrustFederation/AIFT-Genesis",
+      "sourceReferences": [
+        "https://github.com/AIFreedomTrustFederation/Aether_Coin_biozonecurrency/issues/61#issuecomment-7746350412"
+      ],
+      "statement": "New nodes inherit verified structure and available scoped opportunities, not other people's private balances, secrets or grants."
+    },
+    {
+      "acceptanceRequired": [
+        "Concurrent reservations, depleted pool, duplicate claim and nested budget conservation tests."
+      ],
+      "authority": "none",
+      "chapterId": "aift.flight.reverse-pyramid",
+      "id": "aift.claim.reverse-pyramid",
+      "kind": "architecture-proposal",
+      "maturity": "proposed",
+      "ownerRepository": "https://github.com/AIFreedomTrustFederation/Aether_Coin_biozonecurrency",
+      "sourceReferences": [
+        "https://github.com/AIFreedomTrustFederation/Aether_Coin_biozonecurrency/issues/61#issuecomment-7746350412",
+        "https://github.com/AIFreedomTrustFederation/Aether_Coin_biozonecurrency/pull/54"
+      ],
+      "statement": "Finite authorized support can flow directly to eligible emerging projects without recruitment incentives or duplicate balances."
+    },
+    {
+      "acceptanceRequired": [
+        "Versioned integer quote tests, authenticated consent, settlement and recovery tests in research environment."
+      ],
+      "authority": "none",
+      "chapterId": "aift.flight.monetary-value-exchange",
+      "id": "aift.claim.amve",
+      "kind": "architecture-proposal",
+      "maturity": "proposed",
+      "ownerRepository": "https://github.com/AIFreedomTrustFederation/Aether_Coin_biozonecurrency",
+      "sourceReferences": [
+        "https://github.com/AIFreedomTrustFederation/Aether_Coin_biozonecurrency/issues/61"
+      ],
+      "statement": "Native quotes, procurement reservations and settlement must remain separate; no fabricated valuation or unfunded payment."
+    },
+    {
+      "acceptanceRequired": [
+        "Independent currency isolation, duplicate person/epoch claim refusal, partial outcomes and retries."
+      ],
+      "authority": "none",
+      "chapterId": "aift.flight.monetary-value-exchange",
+      "id": "aift.claim.co-generation",
+      "kind": "architecture-proposal",
+      "maturity": "partial-reference",
+      "ownerRepository": "https://github.com/AIFreedomTrustFederation/Aether_Coin_biozonecurrency",
+      "sourceReferences": [
+        "https://github.com/AIFreedomTrustFederation/Aether_Coin_biozonecurrency/pull/58"
+      ],
+      "statement": "Local currencies and Federation entitlement requests use separate policy and settlement authority."
+    },
+    {
+      "acceptanceRequired": [
+        "Verify exact-head executed tests, enforce dependency closure at applicable write boundaries, independently accept."
+      ],
+      "authority": "none",
+      "chapterId": "aift.flight.artifact-gateway",
+      "id": "aift.claim.artifact-completeness",
+      "kind": "engineering-observation",
+      "maturity": "author-reported-tested",
+      "ownerRepository": "https://github.com/AIFreedomTrustFederation/c-848263",
+      "sourceReferences": [
+        "https://github.com/AIFreedomTrustFederation/c-848263/pull/43"
+      ],
+      "statement": "Cortex V77 implements a dependency-closure candidate; manifest described as optional and mandatory coverage remains open."
+    },
+    {
+      "acceptanceRequired": [
+        "Known-answer, negative, independent interoperability and migration tests."
+      ],
+      "authority": "none",
+      "chapterId": "aift.flight.post-quantum-security",
+      "id": "aift.claim.post-quantum-migration",
+      "kind": "architecture-proposal",
+      "maturity": "proposed",
+      "ownerRepository": "https://github.com/AIFreedomTrustFederation/Aether_Coin_biozonecurrency",
+      "sourceReferences": [
+        "https://github.com/AIFreedomTrustFederation/Aether_Coin_biozonecurrency/pull/58"
+      ],
+      "statement": "Use reviewed established security mechanisms behind native interfaces; quantum resistance must be demonstrated, not inferred."
+    },
+    {
+      "acceptanceRequired": [
+        "Bind evidence to exact revision, environment, artifact digest, scope and reviewer."
+      ],
+      "authority": "none",
+      "chapterId": "aift.flight.research-commissioning",
+      "id": "aift.claim.commissioning",
+      "kind": "acceptance-requirement",
+      "maturity": "proposed",
+      "ownerRepository": "https://github.com/AIFreedomTrustFederation/biozone-harmony-boost",
+      "sourceReferences": [
+        "https://github.com/AIFreedomTrustFederation/biozone-harmony-boost/issues/36"
+      ],
+      "statement": "Source implementation, testing, independent acceptance, merge, deployment and commissioning are distinct evidence states."
+    }
+  ],
+  "coverage": {
+    "chapterCount": 24,
+    "claimCount": 10,
+    "claimIndex": "initial-selected-claims-not-exhaustive",
+    "fullText": "projection binds source hashes; full text remains in the source manifest"
+  },
+  "kind": "aift-flight-paper-projection",
+  "related": {
+    "api": "API.md",
+    "engineeringLedger": "https://github.com/AIFreedomTrustFederation/biozone-harmony-boost/issues/36",
+    "federationManifest": "manifests/federation.manifest.json",
+    "historicalEdition": "docs/aetherion-flight-paper-original.md",
+    "monetaryLedger": "https://github.com/AIFreedomTrustFederation/Aether_Coin_biozonecurrency/issues/61",
+    "ontology": "ONTOLOGY.md"
+  },
+  "schemaVersion": "0.1.0",
+  "source": {
+    "commit": "39070879a32ed6164a302462f30fa39a1eea2107",
+    "gitBlob": "618eb0ea8f0cf76b87bd10fe6f1c9a2bfa5156e0",
+    "manifestSha256": "b2d807561700704b021a1618c5615e897f901aef0d392560d90714da85ba6739",
+    "path": "docs/aetherion-flight-paper-post-quantum-sovereign-network.md",
+    "repository": "https://github.com/AIFreedomTrustFederation/AI-Freedom-Trust",
+    "sourceMarkdownSha256": "139ac2ce7d280bc1f051b77de44e340d7b6adc92a2421149f0c4b711c8333c0d"
+  }
+}

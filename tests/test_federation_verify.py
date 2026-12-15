@@ -15,7 +15,10 @@ class FederationVerifyContractTests(unittest.TestCase):
             "python3 -B -m unittest discover -s tests -v",
             "python3 -B tools/validation/validate_tree.py",
             "python3 -B tools/validation/validate_atlas.py",
+            "python3 -B tools/validation/validate_living_genome.py",
+            "python3 -B tools/generate_living_genome.py --check",
             "python3 -B tools/tree/render_tree.py --check",
+            'test -z "$(git status --porcelain)"',
         )
         self.assertEqual(command.split(" && "), list(stages))
 

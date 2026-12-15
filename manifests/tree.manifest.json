@@ -171,6 +171,18 @@
       "label": "Genesis Federation Role",
       "uri": "FEDERATION.md",
       "type": "repository-document"
+    },
+    {
+      "id": "genesis.living-genome",
+      "label": "Aetherion Living Genome manifest",
+      "uri": "manifests/living-genome.manifest.json",
+      "type": "generated-artifact"
+    },
+    {
+      "id": "ai-freedom-trust.flight-paper",
+      "label": "AI-Freedom-Trust Aetherion Flight Paper manifest",
+      "uri": "https://github.com/AIFreedomTrustFederation/AI-Freedom-Trust/blob/main/manifests/aetherion.flight-paper.json",
+      "type": "external-reference"
     }
   ],
   "nodes": [
@@ -1329,6 +1341,44 @@
         "claimBoundary": "Aetherion is not the end of evolution."
       },
       "presentationRole": "new-seeds"
+    },
+    {
+      "id": "living-genome",
+      "label": "Aetherion Living Genome",
+      "shortLabel": "Living Genome",
+      "description": "Machine-readable Living Genome manifest integrating the Aetherion Flight Paper chapters and claims into Genesis with source-pinned projections, claim-to-Tree mappings, and explicit evidence/independent-acceptance boundaries.",
+      "domain": "federation",
+      "epistemicClass": "engineering",
+      "status": "canonical-draft",
+      "tags": [
+        "living-genome",
+        "flight-paper",
+        "doctrine",
+        "integration"
+      ],
+      "sourceRefs": [
+        "genesis.living-genome",
+        "ai-freedom-trust.flight-paper"
+      ],
+      "metadata": {
+        "sourceRepository": "https://github.com/AIFreedomTrustFederation/AI-Freedom-Trust",
+        "sourceManifest": "manifests/aetherion.flight-paper.json",
+        "sourceCommit": "39070879a32ed6164a302462f30fa39a1eea2107",
+        "projectionSha256": "9a131837b76121074edf411210df1442ecc0ab6fe434a7f4b53715ef35a66f8e",
+        "chapterCount": 24,
+        "claimCount": 10,
+        "authority": {
+          "ratifiedAmendment": false,
+          "executionAuthorized": false,
+          "monetaryActivation": false,
+          "productionCertified": false
+        },
+        "evidenceStatus": "not-actively-tested",
+        "independentAcceptanceStatus": "not-started",
+        "claimBoundary": "The Living Genome indexes and integrates claims; it does not certify or activate them."
+      },
+      "presentationRole": "primary",
+      "canonicalUri": "manifests/living-genome.manifest.json"
     }
   ],
   "edges": [
@@ -2094,6 +2144,42 @@
         "genesis.metaphysics",
         "genesis.epistemology"
       ]
+    },
+    {
+      "id": "edge-living-genome-implements-aetherion",
+      "from": "living-genome",
+      "to": "aetherion",
+      "relation": "implements",
+      "epistemicClass": "engineering",
+      "role": "cross-link",
+      "description": "The Living Genome integrates the Flight Paper into the Genesis engineering manifest and connects the verified source chain to Aetherion.",
+      "sourceRefs": [
+        "genesis.living-genome"
+      ]
+    },
+    {
+      "id": "edge-living-genome-implements-governed-repositories",
+      "from": "living-genome",
+      "to": "governed-repositories",
+      "relation": "implements",
+      "epistemicClass": "engineering",
+      "role": "cross-link",
+      "description": "The Living Genome is a governed-repository manifest integration artifact with provenance and evidence boundaries.",
+      "sourceRefs": [
+        "genesis.living-genome"
+      ]
+    },
+    {
+      "id": "edge-aetherion-contains-living-genome",
+      "from": "aetherion",
+      "to": "living-genome",
+      "relation": "contains",
+      "epistemicClass": "engineering",
+      "role": "primary",
+      "description": "Aetherion is the root-adjacent Tree concept contained by the Living Genome integration manifest.",
+      "sourceRefs": [
+        "genesis.living-genome"
+      ]
     }
   ],
   "views": [
@@ -2138,7 +2224,8 @@
       "philosophy/AXIOLOGY.md",
       "science/SYSTEMS_THEORY.md",
       "science/INFORMATION.md",
-      "aift.repo.json"
+      "aift.repo.json",
+      "manifests/living-genome.manifest.json"
     ],
     "schema": "schemas/Tree.schema.json",
     "generator": "tools/tree/render_tree.py",
