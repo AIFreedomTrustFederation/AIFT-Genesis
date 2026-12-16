@@ -1,6 +1,6 @@
 {
   "repo": "AIFT-Genesis",
-  "path": "/data/data/com.termux/files/home/AIFT/AIFT-Genesis",
+  "path": "${AIFT_WORKSPACE}/AIFT-Genesis",
   "capabilities": [
     {
       "name": "status",
