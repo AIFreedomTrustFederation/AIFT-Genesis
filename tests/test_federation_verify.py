@@ -17,6 +17,7 @@ class FederationVerifyContractTests(unittest.TestCase):
             "python3 -B tools/validation/validate_atlas.py",
             "python3 -B tools/validation/validate_living_genome.py",
             "python3 -B tools/generate_living_genome.py --check",
+            "python3 -B tools/validation/validate_living_genome_elements.py",
             "python3 -B tools/tree/render_tree.py --check",
             'test -z "$(git status --porcelain)"',
         )

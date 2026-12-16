@@ -51,7 +51,7 @@
         },
         {
           "name": "Validate Living Genome",
-          "run": "python tools/validation/validate_living_genome.py\npython tools/generate_living_genome.py --check"
+          "run": "python tools/validation/validate_living_genome.py\npython tools/generate_living_genome.py --check\npython tools/validation/validate_living_genome_elements.py"
         },
         {
           "name": "Check deterministic Tree artifacts",
