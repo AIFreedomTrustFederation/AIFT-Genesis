@@ -49,3 +49,27 @@ The Atlas validator checks:
 - provenance source documents exist;
 - the Tree manifest does not embed Atlas records.
 
+## Living Genome elements
+
+Validate the element evidence index, which records the seven evidence stages
+for each Federation element against the canonical Living Genome:
+
+```powershell
+python tools\validation\validate_living_genome_elements.py
+```
+
+The element validator checks:
+
+- the index is bound to the current `manifests/living-genome.manifest.json` digest;
+- every element declares all seven stages, and each reached stage names a full
+  40-character revision, a ref, a verification date and evidence;
+- runtime acceptance needs integration on main, physical acceptance needs
+  runtime acceptance, and production commissioning needs every earlier gate
+  plus a recorded human approval;
+- accepted source names an independent reviewer or role;
+- registry references resolve (Genesis-local registries are checked against
+  this revision; remote registries are pinned to an exact commit);
+- no registry record is copied and no personal or activity field appears;
+- dependencies exist and form no cycle.
+
+See `docs/living-genome-elements.md`.

@@ -1,0 +1,529 @@
+{
+  "kind": "living-genome-element-index",
+  "schemaVersion": "0.1.0",
+  "genomeId": "aift.living-genome",
+  "genomeManifest": {
+    "path": "manifests/living-genome.manifest.json",
+    "sha256": "6629961f138e5b2c3e3dbcb6675cd1a336473c9e7304951e566b101f0020b7f7"
+  },
+  "status": "canonical-draft",
+  "principle": "The whole exists in every part as structure, not as surveillance.",
+  "authority": {
+    "executionAuthorized": false,
+    "productionCertified": false
+  },
+  "coverage": {
+    "elementCount": 10,
+    "scope": "initial-verified-elements-not-exhaustive: only elements whose revisions were verified between 2026-12-16 and 2026-12-19 are listed; absence from this index is not evidence of absence."
+  },
+  "stageOrder": [
+    "observedSource",
+    "candidateRevision",
+    "acceptedSource",
+    "integratedMain",
+    "runtimeAcceptance",
+    "physicalAcceptance",
+    "productionCommissioning"
+  ],
+  "registries": [
+    {
+      "id": "genesis.atlas",
+      "repository": "AIFreedomTrustFederation/AIFT-Genesis",
+      "path": "manifests/living-atlas.manifest.json",
+      "keyField": "id",
+      "revision": "this-revision"
+    },
+    {
+      "id": "aift-os.federation-registry",
+      "repository": "AIFreedomTrustFederation/AIFT-OS",
+      "path": "registry/federation-registry.json",
+      "keyField": "full_name",
+      "revision": "4091519872a7f7a63def8ebe98d1ff50b5f1b48e"
+    },
+    {
+      "id": "aift-os.monolithic0de-manifest",
+      "repository": "AIFreedomTrustFederation/AIFT-OS",
+      "path": "manifests/monolithic0de.module.json",
+      "keyField": "id",
+      "revision": "4519406c7a97aaa0c52d81de8feb7d0dbb4e6a2a"
+    },
+    {
+      "id": "aift-os.go-module",
+      "repository": "AIFreedomTrustFederation/AIFT-OS",
+      "path": "go.mod",
+      "keyField": "package",
+      "revision": "dd3232dd25b6534253238a28d4c4b73e92cf5273"
+    },
+    {
+      "id": "aift-os.native-scheduler-roles",
+      "repository": "AIFreedomTrustFederation/AIFT-OS",
+      "path": "registry/native-scheduler/intelligence-roles.json",
+      "keyField": "scheduleId",
+      "revision": "dd3232dd25b6534253238a28d4c4b73e92cf5273"
+    }
+  ],
+  "elements": [
+    {
+      "id": "aift-os",
+      "kind": "repository",
+      "registryRef": {
+        "registry": "aift-os.federation-registry",
+        "key": "AIFreedomTrustFederation/AIFT-OS"
+      },
+      "dependsOn": [],
+      "stages": {
+        "observedSource": {
+          "status": "reached",
+          "revision": "4091519872a7f7a63def8ebe98d1ff50b5f1b48e",
+          "ref": "main",
+          "verifiedAt": "2026-12-16",
+          "evidence": [
+            "git fetch of origin/main"
+          ]
+        },
+        "candidateRevision": {
+          "status": "not-evidenced"
+        },
+        "acceptedSource": {
+          "status": "not-evidenced"
+        },
+        "integratedMain": {
+          "status": "not-evidenced",
+          "note": "Repository stages are carried by the modules and documents inside it."
+        },
+        "runtimeAcceptance": {
+          "status": "not-evidenced"
+        },
+        "physicalAcceptance": {
+          "status": "not-evidenced"
+        },
+        "productionCommissioning": {
+          "status": "not-evidenced"
+        }
+      }
+    },
+    {
+      "id": "aift-genesis",
+      "kind": "repository",
+      "registryRef": {
+        "registry": "genesis.atlas",
+        "key": "repo-aift-genesis"
+      },
+      "dependsOn": [],
+      "stages": {
+        "observedSource": {
+          "status": "reached",
+          "revision": "0f293706a9d1f813f78edf1071eb75f605f9bab7",
+          "ref": "main",
+          "verifiedAt": "2026-12-16",
+          "evidence": [
+            "git fetch of origin/main"
+          ]
+        },
+        "candidateRevision": {
+          "status": "not-evidenced"
+        },
+        "acceptedSource": {
+          "status": "not-evidenced"
+        },
+        "integratedMain": {
+          "status": "not-evidenced"
+        },
+        "runtimeAcceptance": {
+          "status": "not-evidenced"
+        },
+        "physicalAcceptance": {
+          "status": "not-evidenced"
+        },
+        "productionCommissioning": {
+          "status": "not-evidenced"
+        }
+      }
+    },
+    {
+      "id": "living-genome",
+      "kind": "document",
+      "registryRef": {
+        "registry": "genesis.atlas",
+        "key": "publication-living-genome"
+      },
+      "dependsOn": [
+        "aift-genesis"
+      ],
+      "stages": {
+        "observedSource": {
+          "status": "reached",
+          "revision": "0f293706a9d1f813f78edf1071eb75f605f9bab7",
+          "ref": "main",
+          "verifiedAt": "2026-12-16",
+          "evidence": [
+            "manifests/living-genome.manifest.json present at this revision"
+          ]
+        },
+        "candidateRevision": {
+          "status": "not-evidenced"
+        },
+        "acceptedSource": {
+          "status": "not-evidenced",
+          "note": "No independent acceptance record found."
+        },
+        "integratedMain": {
+          "status": "reached",
+          "revision": "0f293706a9d1f813f78edf1071eb75f605f9bab7",
+          "ref": "main",
+          "verifiedAt": "2026-12-16",
+          "evidence": [
+            "manifests/living-genome.manifest.json present on main at this revision",
+            "tools/validation/validate_living_genome.py passes at this revision"
+          ]
+        },
+        "runtimeAcceptance": {
+          "status": "not-evidenced"
+        },
+        "physicalAcceptance": {
+          "status": "not-evidenced"
+        },
+        "productionCommissioning": {
+          "status": "not-evidenced"
+        }
+      }
+    },
+    {
+      "id": "monolithic0de",
+      "kind": "module",
+      "registryRef": {
+        "registry": "aift-os.monolithic0de-manifest",
+        "key": "monolithic0de"
+      },
+      "dependsOn": [
+        "aift-os"
+      ],
+      "stages": {
+        "observedSource": {
+          "status": "reached",
+          "revision": "4519406c7a97aaa0c52d81de8feb7d0dbb4e6a2a",
+          "ref": "feat/living-federation-v58",
+          "verifiedAt": "2026-12-16",
+          "evidence": [
+            "manifests/monolithic0de.module.json and internal/monolithic0de present at this revision",
+            "go test ./internal/monolithic0de/ passed locally"
+          ]
+        },
+        "candidateRevision": {
+          "status": "not-evidenced"
+        },
+        "acceptedSource": {
+          "status": "not-evidenced"
+        },
+        "integratedMain": {
+          "status": "not-evidenced",
+          "note": "Present on the v58 integration branch, not on main."
+        },
+        "runtimeAcceptance": {
+          "status": "not-evidenced"
+        },
+        "physicalAcceptance": {
+          "status": "not-evidenced"
+        },
+        "productionCommissioning": {
+          "status": "not-evidenced"
+        }
+      }
+    },
+    {
+      "id": "native-scheduler",
+      "kind": "module",
+      "registryRef": {
+        "registry": "aift-os.go-module",
+        "key": "internal/nativesched"
+      },
+      "dependsOn": [
+        "aift-os",
+        "monolithic0de"
+      ],
+      "stages": {
+        "observedSource": {
+          "status": "reached",
+          "revision": "dd3232dd25b6534253238a28d4c4b73e92cf5273",
+          "ref": "claude/native-scheduler-leased-occurrences",
+          "verifiedAt": "2026-12-19",
+          "evidence": [
+            "internal/nativesched present at this revision"
+          ]
+        },
+        "candidateRevision": {
+          "status": "reached",
+          "revision": "dd3232dd25b6534253238a28d4c4b73e92cf5273",
+          "ref": "pull/251",
+          "verifiedAt": "2026-12-19",
+          "evidence": [
+            "AIFT-OS PR #251 open into feat/living-federation-v58",
+            "hosted CI passed at this revision; not independently reviewed"
+          ]
+        },
+        "acceptedSource": {
+          "status": "not-evidenced"
+        },
+        "integratedMain": {
+          "status": "not-evidenced"
+        },
+        "runtimeAcceptance": {
+          "status": "not-evidenced"
+        },
+        "physicalAcceptance": {
+          "status": "not-evidenced"
+        },
+        "productionCommissioning": {
+          "status": "not-evidenced"
+        }
+      }
+    },
+    {
+      "id": "alia-observatory",
+      "kind": "service",
+      "registryRef": {
+        "registry": "aift-os.native-scheduler-roles",
+        "key": "alia.observatory"
+      },
+      "dependsOn": [
+        "native-scheduler"
+      ],
+      "stages": {
+        "observedSource": {
+          "status": "reached",
+          "revision": "dd3232dd25b6534253238a28d4c4b73e92cf5273",
+          "ref": "claude/native-scheduler-leased-occurrences",
+          "verifiedAt": "2026-12-19",
+          "evidence": [
+            "ALIA Federation Observatory schedule registered disabled in registry/native-scheduler/intelligence-roles.json"
+          ]
+        },
+        "candidateRevision": {
+          "status": "reached",
+          "revision": "dd3232dd25b6534253238a28d4c4b73e92cf5273",
+          "ref": "pull/251",
+          "verifiedAt": "2026-12-19",
+          "evidence": [
+            "AIFT-OS PR #251 open into feat/living-federation-v58",
+            "hosted CI passed at this revision; not independently reviewed"
+          ]
+        },
+        "acceptedSource": {
+          "status": "not-evidenced"
+        },
+        "integratedMain": {
+          "status": "not-evidenced"
+        },
+        "runtimeAcceptance": {
+          "status": "not-evidenced",
+          "note": "Registered disabled; no handler and no native worker exist."
+        },
+        "physicalAcceptance": {
+          "status": "not-evidenced"
+        },
+        "productionCommissioning": {
+          "status": "not-evidenced"
+        }
+      }
+    },
+    {
+      "id": "hermes-acceptance",
+      "kind": "service",
+      "registryRef": {
+        "registry": "aift-os.native-scheduler-roles",
+        "key": "monolithic0de.acceptance"
+      },
+      "dependsOn": [
+        "native-scheduler"
+      ],
+      "stages": {
+        "observedSource": {
+          "status": "reached",
+          "revision": "dd3232dd25b6534253238a28d4c4b73e92cf5273",
+          "ref": "claude/native-scheduler-leased-occurrences",
+          "verifiedAt": "2026-12-19",
+          "evidence": [
+            "Hermes independent acceptance schedule registered disabled in registry/native-scheduler/intelligence-roles.json"
+          ]
+        },
+        "candidateRevision": {
+          "status": "reached",
+          "revision": "dd3232dd25b6534253238a28d4c4b73e92cf5273",
+          "ref": "pull/251",
+          "verifiedAt": "2026-12-19",
+          "evidence": [
+            "AIFT-OS PR #251 open into feat/living-federation-v58",
+            "hosted CI passed at this revision; not independently reviewed"
+          ]
+        },
+        "acceptedSource": {
+          "status": "not-evidenced"
+        },
+        "integratedMain": {
+          "status": "not-evidenced"
+        },
+        "runtimeAcceptance": {
+          "status": "not-evidenced",
+          "note": "Registered disabled; no handler and no native worker exist."
+        },
+        "physicalAcceptance": {
+          "status": "not-evidenced"
+        },
+        "productionCommissioning": {
+          "status": "not-evidenced"
+        }
+      }
+    },
+    {
+      "id": "mysterion-living-genome",
+      "kind": "service",
+      "registryRef": {
+        "registry": "aift-os.native-scheduler-roles",
+        "key": "living-genome.reconcile"
+      },
+      "dependsOn": [
+        "native-scheduler",
+        "living-genome"
+      ],
+      "stages": {
+        "observedSource": {
+          "status": "reached",
+          "revision": "dd3232dd25b6534253238a28d4c4b73e92cf5273",
+          "ref": "claude/native-scheduler-leased-occurrences",
+          "verifiedAt": "2026-12-19",
+          "evidence": [
+            "Mysterion Living Genome and integration intelligence schedule registered disabled in registry/native-scheduler/intelligence-roles.json"
+          ]
+        },
+        "candidateRevision": {
+          "status": "reached",
+          "revision": "dd3232dd25b6534253238a28d4c4b73e92cf5273",
+          "ref": "pull/251",
+          "verifiedAt": "2026-12-19",
+          "evidence": [
+            "AIFT-OS PR #251 open into feat/living-federation-v58",
+            "hosted CI passed at this revision; not independently reviewed"
+          ]
+        },
+        "acceptedSource": {
+          "status": "not-evidenced"
+        },
+        "integratedMain": {
+          "status": "not-evidenced"
+        },
+        "runtimeAcceptance": {
+          "status": "not-evidenced",
+          "note": "Registered disabled; no handler and no native worker exist."
+        },
+        "physicalAcceptance": {
+          "status": "not-evidenced"
+        },
+        "productionCommissioning": {
+          "status": "not-evidenced"
+        }
+      }
+    },
+    {
+      "id": "booksmith-living-memory",
+      "kind": "service",
+      "registryRef": {
+        "registry": "aift-os.native-scheduler-roles",
+        "key": "booksmith.memory.reconcile"
+      },
+      "dependsOn": [
+        "native-scheduler"
+      ],
+      "stages": {
+        "observedSource": {
+          "status": "reached",
+          "revision": "dd3232dd25b6534253238a28d4c4b73e92cf5273",
+          "ref": "claude/native-scheduler-leased-occurrences",
+          "verifiedAt": "2026-12-19",
+          "evidence": [
+            "Booksmith Living Memory schedule registered disabled in registry/native-scheduler/intelligence-roles.json"
+          ]
+        },
+        "candidateRevision": {
+          "status": "reached",
+          "revision": "dd3232dd25b6534253238a28d4c4b73e92cf5273",
+          "ref": "pull/251",
+          "verifiedAt": "2026-12-19",
+          "evidence": [
+            "AIFT-OS PR #251 open into feat/living-federation-v58",
+            "hosted CI passed at this revision; not independently reviewed"
+          ]
+        },
+        "acceptedSource": {
+          "status": "not-evidenced"
+        },
+        "integratedMain": {
+          "status": "not-evidenced"
+        },
+        "runtimeAcceptance": {
+          "status": "not-evidenced",
+          "note": "Registered disabled; no handler and no native worker exist."
+        },
+        "physicalAcceptance": {
+          "status": "not-evidenced"
+        },
+        "productionCommissioning": {
+          "status": "not-evidenced"
+        }
+      }
+    },
+    {
+      "id": "aetherion-research",
+      "kind": "service",
+      "registryRef": {
+        "registry": "aift-os.native-scheduler-roles",
+        "key": "aetherion.research"
+      },
+      "dependsOn": [
+        "native-scheduler"
+      ],
+      "stages": {
+        "observedSource": {
+          "status": "reached",
+          "revision": "dd3232dd25b6534253238a28d4c4b73e92cf5273",
+          "ref": "claude/native-scheduler-leased-occurrences",
+          "verifiedAt": "2026-12-19",
+          "evidence": [
+            "Aetherion research and evolution schedule registered disabled in registry/native-scheduler/intelligence-roles.json"
+          ]
+        },
+        "candidateRevision": {
+          "status": "reached",
+          "revision": "dd3232dd25b6534253238a28d4c4b73e92cf5273",
+          "ref": "pull/251",
+          "verifiedAt": "2026-12-19",
+          "evidence": [
+            "AIFT-OS PR #251 open into feat/living-federation-v58",
+            "hosted CI passed at this revision; not independently reviewed"
+          ]
+        },
+        "acceptedSource": {
+          "status": "not-evidenced"
+        },
+        "integratedMain": {
+          "status": "not-evidenced"
+        },
+        "runtimeAcceptance": {
+          "status": "not-evidenced",
+          "note": "Registered disabled; no handler and no native worker exist."
+        },
+        "physicalAcceptance": {
+          "status": "not-evidenced"
+        },
+        "productionCommissioning": {
+          "status": "not-evidenced"
+        }
+      }
+    }
+  ],
+  "provenance": {
+    "repository": "AIFreedomTrustFederation/AIFT-Genesis",
+    "schema": "schemas/LivingGenomeElements.schema.json",
+    "validator": "tools/validation/validate_living_genome_elements.py",
+    "documentation": "docs/living-genome-elements.md"
+  }
+}
