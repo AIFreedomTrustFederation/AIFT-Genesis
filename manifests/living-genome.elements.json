@@ -14,7 +14,7 @@
   },
   "coverage": {
     "elementCount": 10,
-    "scope": "initial-verified-elements-not-exhaustive: only elements whose revisions were verified on 2026-12-16 are listed; absence from this index is not evidence of absence."
+    "scope": "initial-verified-elements-not-exhaustive: only elements whose revisions were verified between 2026-12-16 and 2026-12-19 are listed; absence from this index is not evidence of absence."
   },
   "stageOrder": [
     "observedSource",
@@ -52,14 +52,14 @@
       "repository": "AIFreedomTrustFederation/AIFT-OS",
       "path": "go.mod",
       "keyField": "package",
-      "revision": "f436f82023f93d795034dc53ca13281011181923"
+      "revision": "dd3232dd25b6534253238a28d4c4b73e92cf5273"
     },
     {
       "id": "aift-os.native-scheduler-roles",
       "repository": "AIFreedomTrustFederation/AIFT-OS",
       "path": "registry/native-scheduler/intelligence-roles.json",
       "keyField": "scheduleId",
-      "revision": "f436f82023f93d795034dc53ca13281011181923"
+      "revision": "dd3232dd25b6534253238a28d4c4b73e92cf5273"
     }
   ],
   "elements": [
@@ -244,21 +244,21 @@
       "stages": {
         "observedSource": {
           "status": "reached",
-          "revision": "f436f82023f93d795034dc53ca13281011181923",
+          "revision": "dd3232dd25b6534253238a28d4c4b73e92cf5273",
           "ref": "claude/native-scheduler-leased-occurrences",
-          "verifiedAt": "2026-12-16",
+          "verifiedAt": "2026-12-19",
           "evidence": [
             "internal/nativesched present at this revision"
           ]
         },
         "candidateRevision": {
           "status": "reached",
-          "revision": "f436f82023f93d795034dc53ca13281011181923",
+          "revision": "dd3232dd25b6534253238a28d4c4b73e92cf5273",
           "ref": "pull/251",
-          "verifiedAt": "2026-12-16",
+          "verifiedAt": "2026-12-19",
           "evidence": [
             "AIFT-OS PR #251 open into feat/living-federation-v58",
-            "make verify passed locally at this revision; not independently reviewed"
+            "hosted CI passed at this revision; not independently reviewed"
           ]
         },
         "acceptedSource": {
@@ -291,21 +291,21 @@
       "stages": {
         "observedSource": {
           "status": "reached",
-          "revision": "f436f82023f93d795034dc53ca13281011181923",
+          "revision": "dd3232dd25b6534253238a28d4c4b73e92cf5273",
           "ref": "claude/native-scheduler-leased-occurrences",
-          "verifiedAt": "2026-12-16",
+          "verifiedAt": "2026-12-19",
           "evidence": [
             "ALIA Federation Observatory schedule registered disabled in registry/native-scheduler/intelligence-roles.json"
           ]
         },
         "candidateRevision": {
           "status": "reached",
-          "revision": "f436f82023f93d795034dc53ca13281011181923",
+          "revision": "dd3232dd25b6534253238a28d4c4b73e92cf5273",
           "ref": "pull/251",
-          "verifiedAt": "2026-12-16",
+          "verifiedAt": "2026-12-19",
           "evidence": [
             "AIFT-OS PR #251 open into feat/living-federation-v58",
-            "make verify passed locally at this revision; not independently reviewed"
+            "hosted CI passed at this revision; not independently reviewed"
           ]
         },
         "acceptedSource": {
@@ -339,21 +339,21 @@
       "stages": {
         "observedSource": {
           "status": "reached",
-          "revision": "f436f82023f93d795034dc53ca13281011181923",
+          "revision": "dd3232dd25b6534253238a28d4c4b73e92cf5273",
           "ref": "claude/native-scheduler-leased-occurrences",
-          "verifiedAt": "2026-12-16",
+          "verifiedAt": "2026-12-19",
           "evidence": [
             "Hermes independent acceptance schedule registered disabled in registry/native-scheduler/intelligence-roles.json"
           ]
         },
         "candidateRevision": {
           "status": "reached",
-          "revision": "f436f82023f93d795034dc53ca13281011181923",
+          "revision": "dd3232dd25b6534253238a28d4c4b73e92cf5273",
           "ref": "pull/251",
-          "verifiedAt": "2026-12-16",
+          "verifiedAt": "2026-12-19",
           "evidence": [
             "AIFT-OS PR #251 open into feat/living-federation-v58",
-            "make verify passed locally at this revision; not independently reviewed"
+            "hosted CI passed at this revision; not independently reviewed"
           ]
         },
         "acceptedSource": {
@@ -388,21 +388,21 @@
       "stages": {
         "observedSource": {
           "status": "reached",
-          "revision": "f436f82023f93d795034dc53ca13281011181923",
+          "revision": "dd3232dd25b6534253238a28d4c4b73e92cf5273",
           "ref": "claude/native-scheduler-leased-occurrences",
-          "verifiedAt": "2026-12-16",
+          "verifiedAt": "2026-12-19",
           "evidence": [
             "Mysterion Living Genome and integration intelligence schedule registered disabled in registry/native-scheduler/intelligence-roles.json"
           ]
         },
         "candidateRevision": {
           "status": "reached",
-          "revision": "f436f82023f93d795034dc53ca13281011181923",
+          "revision": "dd3232dd25b6534253238a28d4c4b73e92cf5273",
           "ref": "pull/251",
-          "verifiedAt": "2026-12-16",
+          "verifiedAt": "2026-12-19",
           "evidence": [
             "AIFT-OS PR #251 open into feat/living-federation-v58",
-            "make verify passed locally at this revision; not independently reviewed"
+            "hosted CI passed at this revision; not independently reviewed"
           ]
         },
         "acceptedSource": {
@@ -436,21 +436,21 @@
       "stages": {
         "observedSource": {
           "status": "reached",
-          "revision": "f436f82023f93d795034dc53ca13281011181923",
+          "revision": "dd3232dd25b6534253238a28d4c4b73e92cf5273",
           "ref": "claude/native-scheduler-leased-occurrences",
-          "verifiedAt": "2026-12-16",
+          "verifiedAt": "2026-12-19",
           "evidence": [
             "Booksmith Living Memory schedule registered disabled in registry/native-scheduler/intelligence-roles.json"
           ]
         },
         "candidateRevision": {
           "status": "reached",
-          "revision": "f436f82023f93d795034dc53ca13281011181923",
+          "revision": "dd3232dd25b6534253238a28d4c4b73e92cf5273",
           "ref": "pull/251",
-          "verifiedAt": "2026-12-16",
+          "verifiedAt": "2026-12-19",
           "evidence": [
             "AIFT-OS PR #251 open into feat/living-federation-v58",
-            "make verify passed locally at this revision; not independently reviewed"
+            "hosted CI passed at this revision; not independently reviewed"
           ]
         },
         "acceptedSource": {
@@ -484,21 +484,21 @@
       "stages": {
         "observedSource": {
           "status": "reached",
-          "revision": "f436f82023f93d795034dc53ca13281011181923",
+          "revision": "dd3232dd25b6534253238a28d4c4b73e92cf5273",
           "ref": "claude/native-scheduler-leased-occurrences",
-          "verifiedAt": "2026-12-16",
+          "verifiedAt": "2026-12-19",
           "evidence": [
             "Aetherion research and evolution schedule registered disabled in registry/native-scheduler/intelligence-roles.json"
           ]
         },
         "candidateRevision": {
           "status": "reached",
-          "revision": "f436f82023f93d795034dc53ca13281011181923",
+          "revision": "dd3232dd25b6534253238a28d4c4b73e92cf5273",
           "ref": "pull/251",
-          "verifiedAt": "2026-12-16",
+          "verifiedAt": "2026-12-19",
           "evidence": [
             "AIFT-OS PR #251 open into feat/living-federation-v58",
-            "make verify passed locally at this revision; not independently reviewed"
+            "hosted CI passed at this revision; not independently reviewed"
           ]
         },
         "acceptedSource": {
