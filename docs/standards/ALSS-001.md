@@ -1,0 +1,12 @@
+# ALSS-001 — Aetherion Living Spectrum
+Status: proposed for acceptance; not a claim of experimental validation.
+## Inheritance
+All Federation designs, infographics, models and experiments shall distinguish symbolic conventions, mathematical definitions, numerical reproduction, empirical measurement and independent replication (E0–E4). Evidence levels apply to individual claims, not entire projects. Preserve existing Tree and Atlas epistemic categories; do not replace them.
+## Geometry
+Use explicit coordinates, units, domains, projection and tolerances. A ring torus uses x=(R+r cos v)cos u, y=(R+r cos v)sin u, z=r sin v, R>r>0, u,v periodic modulo 2π. Nested shells share an explicitly declared axis; a horn torus is singular and must be identified separately. A golden spiral is r=a exp(2 ln(phi) theta/pi), phi=(1+sqrt(5))/2. Equal-radius Flower of Life centers lie on a triangular lattice (a(i+j/2), a sqrt(3)j/2). Other sacred constructions require explicit definitions; no geometry establishes physical truth by itself.
+## Spectrum
+Ivory #FFFFFF with #065F46 or #047857 text; Obsidian #000000 with #34D399 or #10B981 text. Semantic biological #991B1B, artificial #1D4ED8, synthesis #047857; supplementary burgundy #800020, amethyst #581C87, teal #115E59, gold #D4AF37, platinum #E5E4E2. No orange in the brand palette; scientific plots may require faithful calibrated colors. Conceptual toroidal designs use a green equilibrium plane, white central unity and outer convergence, black lower pole and white upper pole. Define the coordinate frame and color transfer function; preserve semantic colors under view rotation. Metallic phase is simulated unless measured. Use linear-light interpolation for additive mixing, documented color spaces and accessible non-color labels. White is not a wavelength.
+## Physical claims
+Vacuum f=c/lambda, E=hf, c=299792458 m/s, h=6.62607015e-34 J s. False color requires a legend and units. Do not equate dimensionless mathematical frequencies with physical frequencies absent a justified mapping. Experimental claims require controls, uncertainty, source revisions and reproducible evidence. Raw sensitive evidence remains restricted.
+## Ownership
+Genesis owns inherited normative definitions; Forge owns reusable implementation patterns; AIFT-OS coordinates discovery and acceptance; .github communicates organization policy. No new external runtime dependencies or duplicate canonical definitions. Existing sovereign domain implementations remain authoritative for their domain.
