@@ -35,11 +35,11 @@ revisions, dependencies and evidence references. It never records what people
 do, and the validator rejects personal or activity fields.
 
 The index lists ten elements whose revisions were checked between 2026-12-16
-and 2026-12-19. No element has accepted source, runtime acceptance, physical acceptance or
+and 2026-12-22. No element has accepted source, runtime acceptance, physical acceptance or
 production commissioning evidence. One element (the Living Genome manifest
 itself) is recorded as integrated on main. The native scheduler and the five
 intelligence-role schedules (ALIA, Hermes, Mysterion, Booksmith, Aetherion) are
-candidate revisions in AIFT-OS PR #251 (head dd3232d), registered disabled with no native
+candidate revisions in AIFT-OS PR #251 (head 2c632fd), registered disabled with no native
 worker running.
 
 ## Technical
